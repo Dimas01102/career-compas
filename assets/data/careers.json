@@ -1,0 +1,122 @@
+[
+  {
+    "id": "frontend",
+    "name": "Frontend Developer",
+    "icon": "layout-template",
+    "description": "Build the interfaces people touch every day — turning designs into fast, accessible, interactive experiences in the browser.",
+    "salary": "$55k – $110k",
+    "duration": "4–6 months",
+    "difficulty": "Beginner",
+    "stages": 10
+  },
+  {
+    "id": "backend",
+    "name": "Backend Developer",
+    "icon": "server",
+    "description": "Design the systems behind the interface — APIs, databases, and business logic that keep products running reliably.",
+    "salary": "$60k – $120k",
+    "duration": "5–7 months",
+    "difficulty": "Intermediate",
+    "stages": 9
+  },
+  {
+    "id": "fullstack",
+    "name": "Full Stack Developer",
+    "icon": "layers",
+    "description": "Own the whole product — from database schema to the pixel on screen. Broad, versatile, and always in demand.",
+    "salary": "$65k – $130k",
+    "duration": "7–9 months",
+    "difficulty": "Intermediate",
+    "stages": 9
+  },
+  {
+    "id": "uiux",
+    "name": "UI/UX Designer",
+    "icon": "pen-tool",
+    "description": "Research how people think, then shape products around it — wireframes, prototypes, and interfaces that feel obvious.",
+    "salary": "$50k – $105k",
+    "duration": "4–6 months",
+    "difficulty": "Beginner",
+    "stages": 7
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile Developer",
+    "icon": "smartphone",
+    "description": "Build native and cross-platform apps that live in people's pockets, optimized for touch, speed, and offline use.",
+    "salary": "$60k – $125k",
+    "duration": "5–7 months",
+    "difficulty": "Intermediate",
+    "stages": 8
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud Engineer",
+    "icon": "cloud",
+    "description": "Design and operate infrastructure that scales — provisioning, networking, and reliability across cloud platforms.",
+    "salary": "$70k – $135k",
+    "duration": "6–8 months",
+    "difficulty": "Advanced",
+    "stages": 8
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cyber Security Analyst",
+    "icon": "shield",
+    "description": "Defend systems and data — finding weaknesses before attackers do, and responding fast when something breaks.",
+    "salary": "$65k – $130k",
+    "duration": "6–9 months",
+    "difficulty": "Advanced",
+    "stages": 8
+  },
+  {
+    "id": "ai-engineer",
+    "name": "AI Engineer",
+    "icon": "brain-circuit",
+    "description": "Build applications powered by machine learning models — from prompt design to production inference pipelines.",
+    "salary": "$75k – $150k",
+    "duration": "7–10 months",
+    "difficulty": "Advanced",
+    "stages": 9
+  },
+  {
+    "id": "data-analyst",
+    "name": "Data Analyst",
+    "icon": "bar-chart-3",
+    "description": "Turn raw numbers into decisions — cleaning data, building dashboards, and telling the story behind the metrics.",
+    "salary": "$50k – $100k",
+    "duration": "4–6 months",
+    "difficulty": "Beginner",
+    "stages": 7
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine Learning Engineer",
+    "icon": "cpu",
+    "description": "Train, evaluate, and ship models at scale — the math and the engineering discipline that makes it production-ready.",
+    "salary": "$80k – $155k",
+    "duration": "8–10 months",
+    "difficulty": "Advanced",
+    "stages": 9
+  },
+  {
+    "id": "devops",
+    "name": "DevOps Engineer",
+    "icon": "git-branch",
+    "description": "Bridge development and operations — automated pipelines, monitoring, and infrastructure as code.",
+    "salary": "$70k – $135k",
+    "duration": "6–8 months",
+    "difficulty": "Advanced",
+    "stages": 8
+  },
+  {
+    "id": "game-dev",
+    "name": "Game Developer",
+    "icon": "gamepad-2",
+    "description": "Build the worlds people play in — gameplay systems, rendering, and the feel that keeps players coming back.",
+    "salary": "$55k – $115k",
+    "duration": "7–9 months",
+    "difficulty": "Intermediate",
+    "stages": 8
+  }
+]
