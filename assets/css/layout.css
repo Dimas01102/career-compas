@@ -245,7 +245,9 @@
   margin-bottom: var(--space-4);
 }
 .footer__col a {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-size: var(--fs-small);
   color: var(--color-text-secondary);
   padding-block: var(--space-2);
@@ -267,20 +269,18 @@
 }
 
 .view-all {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 8px;
   font-weight: 600 !important;
 }
 
 .view-all i {
-  width: 16px;
-  height: 16px;
-  transition: transform 0.25s ease;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  transition: transform .2s ease;
 }
 
 .view-all:hover i {
-  transform: translateX(5px);
+  transform: translateX(3px);
 }
 
 .footer__brand-col p {
