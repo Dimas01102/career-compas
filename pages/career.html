@@ -1,133 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Career Explorer Career Compass</title>
-<meta name="description" content="Browse 12 tech career paths with salary range, duration, and difficulty, and jump into a structured roadmap." />
-<link rel="stylesheet" href="../assets/css/variables.css" />
-<link rel="stylesheet" href="../assets/css/themes.css" />
-<link rel="stylesheet" href="../assets/css/base.css" />
-<link rel="stylesheet" href="../assets/css/layout.css" />
-<link rel="stylesheet" href="../assets/css/components.css" />
-<link rel="stylesheet" href="../assets/css/animations.css" />
-<link rel="stylesheet" href="../assets/css/utilities.css" />
-<link rel="stylesheet" href="../assets/css/pages.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-<div class="scroll-progress"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career Explorer Career Compass</title>
+    <meta
+      name="description"
+      content="Browse 12 tech career paths with salary range, duration, and difficulty, and jump into a structured roadmap."
+    />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/themes.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+    <link rel="stylesheet" href="../assets/css/utilities.css" />
+    <link rel="stylesheet" href="../assets/css/pages.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
 
-<header class="navbar">
-  <div class="container navbar__inner">
-    <a href="index.html" class="navbar__brand"><i data-lucide="compass" class="icon"></i> Career Compass</a>
-    <nav class="navbar__links" aria-label="Primary">
-      <a href="index.html" class="navbar__link" data-page="home">Home</a>
-      <a href="career.html" class="navbar__link" data-page="careers">Explorer</a>
-      <a href="dashboard.html" class="navbar__link" data-page="dashboard">Dashboard</a>
-      <a href="achievements.html" class="navbar__link" data-page="achievements">Achievements</a>
-      <a href="resources.html" class="navbar__link" data-page="resources">Resources</a>
-    </nav>
-    <div class="navbar__actions">
-      <button class="btn btn--secondary btn--sm" data-action="open-command" aria-label="Open command palette">
-        <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
-      </button>
-      <button class="theme-toggle" data-action="toggle-theme" aria-label="Toggle dark mode">
-        <i data-lucide="sun" class="icon icon-sun"></i>
-        <i data-lucide="moon" class="icon icon-moon"></i>
-      </button>
-      <button class="navbar__toggle" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu" class="icon"></i></button>
-    </div>
-  </div>
-</header>
-<div class="mobile-nav">
-  <a class="mobile-nav__link" href="index.html">Home</a>
-  <a class="mobile-nav__link" href="career.html">Explorer</a>
-  <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
-  <a class="mobile-nav__link" href="achievements.html">Achievements</a>
-  <a class="mobile-nav__link" href="resources.html">Resources</a>
-</div>
-
-<main class="page-main">
-  <div class="page-header">
-    <div class="container">
-      <span class="page-header__eyebrow"><i data-lucide="compass" class="icon"></i> Career Explorer</span>
-      <h1 class="page-header__title">Choose your path</h1>
-      <p class="page-header__desc">12 tech careers, each broken into a clear, ordered roadmap. Filter by difficulty or search by name to find the right fit.</p>
-    </div>
-  </div>
-
-  <section class="section">
-    <div class="container">
-      <div class="toolbar">
-        <div class="search-bar toolbar__search">
-          <i data-lucide="search" class="icon"></i>
-          <input type="text" id="career-search" class="input" placeholder="Search careers (e.g. frontend, cloud, AI)..." aria-label="Search careers" />
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__brand"
+          ><i data-lucide="compass" class="icon"></i> Career Compass</a
+        >
+        <nav class="navbar__links" aria-label="Primary">
+          <a href="index.html" class="navbar__link" data-page="home">Home</a>
+          <a href="career.html" class="navbar__link" data-page="careers"
+            >Explorer</a
+          >
+          <a href="dashboard.html" class="navbar__link" data-page="dashboard"
+            >Dashboard</a
+          >
+          <a
+            href="achievements.html"
+            class="navbar__link"
+            data-page="achievements"
+            >Achievements</a
+          >
+          <a href="resources.html" class="navbar__link" data-page="resources"
+            >Resources</a
+          >
+        </nav>
+        <div class="navbar__actions">
+          <button
+            class="btn btn--secondary btn--sm"
+            data-action="open-command"
+            aria-label="Open command palette"
+          >
+            <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
+          </button>
+          <button
+            class="theme-toggle"
+            data-action="toggle-theme"
+            aria-label="Toggle dark mode"
+          >
+            <i data-lucide="sun" class="icon icon-sun"></i>
+            <i data-lucide="moon" class="icon icon-moon"></i>
+          </button>
+          <button
+            class="navbar__toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" class="icon"></i>
+          </button>
         </div>
-        <div class="filter-row" id="career-filters">
-          <button class="chip is-active" data-filter="all">All levels</button>
-          <button class="chip" data-filter="beginner">Beginner</button>
-          <button class="chip" data-filter="intermediate">Intermediate</button>
-          <button class="chip" data-filter="advanced">Advanced</button>
+      </div>
+    </header>
+    <div class="mobile-nav">
+      <a class="mobile-nav__link" href="index.html">Home</a>
+      <a class="mobile-nav__link" href="career.html">Explorer</a>
+      <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
+      <a class="mobile-nav__link" href="achievements.html">Achievements</a>
+      <a class="mobile-nav__link" href="resources.html">Resources</a>
+    </div>
+
+    <main class="page-main">
+      <div class="page-header">
+        <div class="container">
+          <span class="page-header__eyebrow"
+            ><i data-lucide="compass" class="icon"></i> Career Explorer</span
+          >
+          <h1 class="page-header__title">Choose your path</h1>
+          <p class="page-header__desc">
+            12 tech careers, each broken into a clear, ordered roadmap. Filter
+            by difficulty or search by name to find the right fit.
+          </p>
         </div>
       </div>
 
-      <div class="career-grid stagger" id="career-grid"></div>
+      <section class="section">
+        <div class="container">
+          <div class="toolbar">
+            <div class="search-bar toolbar__search">
+              <i data-lucide="search" class="icon"></i>
+              <input
+                type="text"
+                id="career-search"
+                class="input"
+                placeholder="Search careers (e.g. frontend, cloud, AI)..."
+                aria-label="Search careers"
+              />
+            </div>
+            <div class="filter-row" id="career-filters">
+              <button class="chip is-active" data-filter="all">
+                All levels
+              </button>
+              <button class="chip" data-filter="beginner">Beginner</button>
+              <button class="chip" data-filter="intermediate">
+                Intermediate
+              </button>
+              <button class="chip" data-filter="advanced">Advanced</button>
+            </div>
+          </div>
 
-      <div class="empty-state hidden" id="career-empty">
-        <i data-lucide="search-x" class="empty-state__icon"></i>
-        <div class="empty-state__title">No careers match your search</div>
-        <p class="empty-state__desc">Try a different keyword or clear the difficulty filter.</p>
+          <div class="career-grid stagger" id="career-grid"></div>
+
+          <div class="empty-state hidden" id="career-empty">
+            <i data-lucide="search-x" class="empty-state__icon"></i>
+            <div class="empty-state__title">No careers match your search</div>
+            <p class="empty-state__desc">
+              Try a different keyword or clear the difficulty filter.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__top">
+        <!-- Brand -->
+        <div class="footer__brand-col">
+          <div class="footer__brand">
+            <i data-lucide="compass" class="icon"></i>
+            <span>Career Compass</span>
+          </div>
+
+          <p class="text-small">
+            Build your career step by step with structured learning roadmaps,
+            progress tracking, and curated resources to help you achieve your
+            goals.
+          </p>
+        </div>
+
+        <!-- Product -->
+        <div class="footer__col">
+          <div class="footer__col-title">Product</div>
+
+          <a href="career.html">Career Explorer</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="resources.html">Resources</a>
+        </div>
+
+        <!-- Popular Careers -->
+        <div class="footer__col">
+          <div class="footer__col-title">Popular Careers</div>
+
+          <a href="roadmap.html?career=frontend">Frontend Developer</a>
+          <a href="roadmap.html?career=backend">Backend Developer</a>
+          <a href="roadmap.html?career=ai-engineer">AI Engineer</a>
+
+          <a href="career.html" class="view-all">
+            View All
+            <i data-lucide="chevron-right"></i>
+          </a>
+        </div>
+
+        <!-- Support -->
+        <div class="footer__col">
+          <div class="footer__col-title">Support</div>
+
+          <a href="index.html#faq">FAQ</a>
+          <a href="resources.html">Learning Resources</a>
+          <a href="404.html">Report an Issue</a>
+        </div>
       </div>
-    </div>
-  </section>
-</main>
 
-<footer class="footer">
-  <div class="container footer__top">
-    <div>
-      <div class="footer__brand"><i data-lucide="compass" class="icon"></i> Career Compass</div>
-      <p class="text-small">Build your career step by step, with a roadmap that fits how you actually learn.</p>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Product</div>
-      <a href="career.html">Career Explorer</a>
-      <a href="dashboard.html">Dashboard</a>
-      <a href="achievements.html">Achievements</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Careers</div>
-      <a href="roadmap.html?career=frontend">Frontend Developer</a>
-      <a href="roadmap.html?career=backend">Backend Developer</a>
-      <a href="roadmap.html?career=ai-engineer">AI Engineer</a>
-      <a href="career.html">View all →</a>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Support</div>
-      <a href="index.html#faq">FAQ</a>
-      <a href="404.html">Report an issue</a>
-    </div>
-  </div>
-  <div class="container footer__bottom">
-    <span>© <span data-year></span> Career Compass. All progress stays on your device.</span>
-    <span>Built with HTML, CSS &amp; vanilla JavaScript.</span>
-  </div>
-</footer>
+      <div class="container footer__bottom">
+        <span>
+          © <span data-year></span> Career Compass. All rights reserved.
+        </span>
 
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>window.CC_PAGE_ID = 'careers'; window.CC_PAGE_PREFIX = '';</script>
-<script src="../assets/data/data.js"></script>
-<script src="../assets/js/utils.js"></script>
-<script src="../assets/js/storage.js"></script>
-<script src="../assets/js/theme.js"></script>
-<script src="../assets/js/chart.js"></script>
-<script src="../assets/js/achievement.js"></script>
-<script src="../assets/js/modal.js"></script>
-<script src="../assets/js/command.js"></script>
-<script src="../assets/js/search.js"></script>
-<script src="../assets/js/app.js"></script>
-<script src="../assets/js/career.js"></script>
-</body>
+        <span> Built with HTML5, CSS3 & Vanilla JavaScript. </span>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      window.CC_PAGE_ID = "careers";
+      window.CC_PAGE_PREFIX = "";
+    </script>
+    <script src="../assets/data/data.js"></script>
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/chart.js"></script>
+    <script src="../assets/js/achievement.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/command.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/career.js"></script>
+  </body>
 </html>

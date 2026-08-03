@@ -1,178 +1,274 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dashboard Career Compass</title>
-<meta name="description" content="Your learning statistics: progress, streak, hours learned, and skill charts." />
-<link rel="stylesheet" href="../assets/css/variables.css" />
-<link rel="stylesheet" href="../assets/css/themes.css" />
-<link rel="stylesheet" href="../assets/css/base.css" />
-<link rel="stylesheet" href="../assets/css/layout.css" />
-<link rel="stylesheet" href="../assets/css/components.css" />
-<link rel="stylesheet" href="../assets/css/animations.css" />
-<link rel="stylesheet" href="../assets/css/utilities.css" />
-<link rel="stylesheet" href="../assets/css/pages.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-<div class="scroll-progress"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Career Compass</title>
+    <meta
+      name="description"
+      content="Your learning statistics: progress, streak, hours learned, and skill charts."
+    />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/themes.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+    <link rel="stylesheet" href="../assets/css/utilities.css" />
+    <link rel="stylesheet" href="../assets/css/pages.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
 
-<header class="navbar">
-  <div class="container navbar__inner">
-    <a href="index.html" class="navbar__brand"><i data-lucide="compass" class="icon"></i> Career Compass</a>
-    <nav class="navbar__links" aria-label="Primary">
-      <a href="index.html" class="navbar__link" data-page="home">Home</a>
-      <a href="career.html" class="navbar__link" data-page="careers">Explorer</a>
-      <a href="dashboard.html" class="navbar__link" data-page="dashboard">Dashboard</a>
-      <a href="achievements.html" class="navbar__link" data-page="achievements">Achievements</a>
-      <a href="resources.html" class="navbar__link" data-page="resources">Resources</a>
-    </nav>
-    <div class="navbar__actions">
-      <button class="btn btn--secondary btn--sm" data-action="open-command" aria-label="Open command palette">
-        <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
-      </button>
-      <button class="theme-toggle" data-action="toggle-theme" aria-label="Toggle dark mode">
-        <i data-lucide="sun" class="icon icon-sun"></i>
-        <i data-lucide="moon" class="icon icon-moon"></i>
-      </button>
-      <button class="navbar__toggle" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu" class="icon"></i></button>
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__brand"
+          ><i data-lucide="compass" class="icon"></i> Career Compass</a
+        >
+        <nav class="navbar__links" aria-label="Primary">
+          <a href="index.html" class="navbar__link" data-page="home">Home</a>
+          <a href="career.html" class="navbar__link" data-page="careers"
+            >Explorer</a
+          >
+          <a href="dashboard.html" class="navbar__link" data-page="dashboard"
+            >Dashboard</a
+          >
+          <a
+            href="achievements.html"
+            class="navbar__link"
+            data-page="achievements"
+            >Achievements</a
+          >
+          <a href="resources.html" class="navbar__link" data-page="resources"
+            >Resources</a
+          >
+        </nav>
+        <div class="navbar__actions">
+          <button
+            class="btn btn--secondary btn--sm"
+            data-action="open-command"
+            aria-label="Open command palette"
+          >
+            <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
+          </button>
+          <button
+            class="theme-toggle"
+            data-action="toggle-theme"
+            aria-label="Toggle dark mode"
+          >
+            <i data-lucide="sun" class="icon icon-sun"></i>
+            <i data-lucide="moon" class="icon icon-moon"></i>
+          </button>
+          <button
+            class="navbar__toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" class="icon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav">
+      <a class="mobile-nav__link" href="index.html">Home</a>
+      <a class="mobile-nav__link" href="career.html">Explorer</a>
+      <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
+      <a class="mobile-nav__link" href="achievements.html">Achievements</a>
+      <a class="mobile-nav__link" href="resources.html">Resources</a>
     </div>
-  </div>
-</header>
-<div class="mobile-nav">
-  <a class="mobile-nav__link" href="index.html">Home</a>
-  <a class="mobile-nav__link" href="career.html">Explorer</a>
-  <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
-  <a class="mobile-nav__link" href="achievements.html">Achievements</a>
-  <a class="mobile-nav__link" href="resources.html">Resources</a>
-</div>
 
-<main class="page-main">
-  <div class="page-header">
-    <div class="container flex items-center justify-between" style="flex-wrap:wrap;gap:16px;">
-      <div>
-        <span class="page-header__eyebrow"><i data-lucide="layout-dashboard" class="icon"></i> Dashboard</span>
-        <h1 class="page-header__title">Your learning statistics</h1>
-        <p class="page-header__desc">A snapshot of progress across every roadmap you've started.</p>
-      </div>
-      <div class="flex gap-3">
-        <button class="btn btn--secondary" id="export-progress"><i data-lucide="download" class="icon"></i> Export progress</button>
-        <button class="btn btn--danger" id="reset-progress"><i data-lucide="rotate-ccw" class="icon"></i> Reset</button>
-      </div>
-    </div>
-  </div>
-
-  <section class="section">
-    <div class="container">
-
-      <div class="empty-state hidden" id="dash-empty" style="margin-bottom:32px;">
-        <i data-lucide="rocket" class="empty-state__icon"></i>
-        <div class="empty-state__title">No progress yet</div>
-        <p class="empty-state__desc">Pick a career and complete your first roadmap stage to see your stats fill in here.</p>
-        <a href="career.html" class="btn btn--primary mt-4">Browse careers</a>
-      </div>
-
-      <div class="dash-grid" id="dash-stats"></div>
-
-      <div class="dash-charts">
-        <div class="card chart-panel">
-          <div class="chart-panel__head">
-            <span class="chart-panel__title">Learning Distribution</span>
-            <span class="badge badge--neutral">Hours by career</span>
+    <main class="page-main">
+      <div class="page-header">
+        <div
+          class="container flex items-center justify-between"
+          style="flex-wrap: wrap; gap: 16px"
+        >
+          <div>
+            <span class="page-header__eyebrow"
+              ><i data-lucide="layout-dashboard" class="icon"></i>
+              Dashboard</span
+            >
+            <h1 class="page-header__title">Your learning statistics</h1>
+            <p class="page-header__desc">
+              A snapshot of progress across every roadmap you've started.
+            </p>
           </div>
-          <canvas id="chart-distribution" style="width:100%;height:220px;"></canvas>
-        </div>
-        <div class="card chart-panel">
-          <div class="chart-panel__head">
-            <span class="chart-panel__title">Skill Completion</span>
+          <div class="flex gap-3">
+            <button class="btn btn--secondary" id="export-progress">
+              <i data-lucide="download" class="icon"></i> Export progress
+            </button>
+            <button class="btn btn--danger" id="reset-progress">
+              <i data-lucide="rotate-ccw" class="icon"></i> Reset
+            </button>
           </div>
-          <canvas id="chart-skills" style="width:100%;height:150px;"></canvas>
-          <div id="chart-skills-legend" class="flex flex-col gap-2 mt-4"></div>
-        </div>
-      </div>
-
-      <div class="dash-charts" style="grid-template-columns: 1fr 1fr;">
-        <div class="card chart-panel">
-          <div class="chart-panel__head">
-            <span class="chart-panel__title">Weekly Progress</span>
-            <span class="badge badge--neutral">Last 7 days</span>
-          </div>
-          <canvas id="chart-weekly" style="width:100%;height:180px;"></canvas>
-        </div>
-
-        <div class="card" style="padding:20px;">
-          <div class="chart-panel__head">
-            <span class="chart-panel__title">Goals</span>
-          </div>
-          <div class="field mb-3">
-            <label for="goal-weekly">Weekly goal (hours)</label>
-            <input type="number" min="0" id="goal-weekly" class="input" />
-          </div>
-          <div class="field mb-4">
-            <label for="goal-daily">Daily goal (minutes)</label>
-            <input type="number" min="0" id="goal-daily" class="input" />
-          </div>
-          <button class="btn btn--primary btn--block" id="goal-save">Save goals</button>
         </div>
       </div>
 
-      <div class="card mt-5" style="padding:20px;">
-        <div class="chart-panel__head">
-          <span class="chart-panel__title">Recent Activity</span>
+      <section class="section">
+        <div class="container">
+          <div
+            class="empty-state hidden"
+            id="dash-empty"
+            style="margin-bottom: 32px"
+          >
+            <i data-lucide="rocket" class="empty-state__icon"></i>
+            <div class="empty-state__title">No progress yet</div>
+            <p class="empty-state__desc">
+              Pick a career and complete your first roadmap stage to see your
+              stats fill in here.
+            </p>
+            <a href="career.html" class="btn btn--primary mt-4"
+              >Browse careers</a
+            >
+          </div>
+
+          <div class="dash-grid" id="dash-stats"></div>
+
+          <div class="dash-charts">
+            <div class="card chart-panel">
+              <div class="chart-panel__head">
+                <span class="chart-panel__title">Learning Distribution</span>
+                <span class="badge badge--neutral">Hours by career</span>
+              </div>
+              <canvas
+                id="chart-distribution"
+                style="width: 100%; height: 220px"
+              ></canvas>
+            </div>
+            <div class="card chart-panel">
+              <div class="chart-panel__head">
+                <span class="chart-panel__title">Skill Completion</span>
+              </div>
+              <canvas
+                id="chart-skills"
+                style="width: 100%; height: 150px"
+              ></canvas>
+              <div
+                id="chart-skills-legend"
+                class="flex flex-col gap-2 mt-4"
+              ></div>
+            </div>
+          </div>
+
+          <div class="dash-charts" style="grid-template-columns: 1fr 1fr">
+            <div class="card chart-panel">
+              <div class="chart-panel__head">
+                <span class="chart-panel__title">Weekly Progress</span>
+                <span class="badge badge--neutral">Last 7 days</span>
+              </div>
+              <canvas
+                id="chart-weekly"
+                style="width: 100%; height: 180px"
+              ></canvas>
+            </div>
+
+            <div class="card" style="padding: 20px">
+              <div class="chart-panel__head">
+                <span class="chart-panel__title">Goals</span>
+              </div>
+              <div class="field mb-3">
+                <label for="goal-weekly">Weekly goal (hours)</label>
+                <input type="number" min="0" id="goal-weekly" class="input" />
+              </div>
+              <div class="field mb-4">
+                <label for="goal-daily">Daily goal (minutes)</label>
+                <input type="number" min="0" id="goal-daily" class="input" />
+              </div>
+              <button class="btn btn--primary btn--block" id="goal-save">
+                Save goals
+              </button>
+            </div>
+          </div>
+
+          <div class="card mt-5" style="padding: 20px">
+            <div class="chart-panel__head">
+              <span class="chart-panel__title">Recent Activity</span>
+            </div>
+            <div id="dash-activity"></div>
+          </div>
         </div>
-        <div id="dash-activity"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__top">
+        <!-- Brand -->
+        <div class="footer__brand-col">
+          <div class="footer__brand">
+            <i data-lucide="compass" class="icon"></i>
+            <span>Career Compass</span>
+          </div>
+
+          <p class="text-small">
+            Build your career step by step with structured learning roadmaps,
+            progress tracking, and curated resources to help you achieve your
+            goals.
+          </p>
+        </div>
+
+        <!-- Product -->
+        <div class="footer__col">
+          <div class="footer__col-title">Product</div>
+
+          <a href="career.html">Career Explorer</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="resources.html">Resources</a>
+        </div>
+
+        <!-- Popular Careers -->
+        <div class="footer__col">
+          <div class="footer__col-title">Popular Careers</div>
+
+          <a href="roadmap.html?career=frontend">Frontend Developer</a>
+          <a href="roadmap.html?career=backend">Backend Developer</a>
+          <a href="roadmap.html?career=ai-engineer">AI Engineer</a>
+
+          <a href="career.html" class="view-all">
+            View All
+            <i data-lucide="chevron-right"></i>
+          </a>
+        </div>
+
+        <!-- Support -->
+        <div class="footer__col">
+          <div class="footer__col-title">Support</div>
+
+          <a href="index.html#faq">FAQ</a>
+          <a href="resources.html">Learning Resources</a>
+          <a href="404.html">Report an Issue</a>
+        </div>
       </div>
 
-    </div>
-  </section>
-</main>
+      <div class="container footer__bottom">
+        <span>
+          © <span data-year></span> Career Compass. All rights reserved.
+        </span>
 
-<footer class="footer">
-  <div class="container footer__top">
-    <div>
-      <div class="footer__brand"><i data-lucide="compass" class="icon"></i> Career Compass</div>
-      <p class="text-small">Build your career step by step, with a roadmap that fits how you actually learn.</p>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Product</div>
-      <a href="career.html">Career Explorer</a>
-      <a href="dashboard.html">Dashboard</a>
-      <a href="achievements.html">Achievements</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Careers</div>
-      <a href="roadmap.html?career=frontend">Frontend Developer</a>
-      <a href="roadmap.html?career=backend">Backend Developer</a>
-      <a href="roadmap.html?career=ai-engineer">AI Engineer</a>
-      <a href="career.html">View all →</a>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Support</div>
-      <a href="index.html#faq">FAQ</a>
-      <a href="404.html">Report an issue</a>
-    </div>
-  </div>
-  <div class="container footer__bottom">
-    <span>© <span data-year></span> Career Compass. All progress stays on your device.</span>
-    <span>Built with HTML, CSS &amp; vanilla JavaScript.</span>
-  </div>
-</footer>
+        <span> Built with HTML5, CSS3 & Vanilla JavaScript. </span>
+      </div>
+    </footer>
 
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>window.CC_PAGE_ID = 'dashboard'; window.CC_PAGE_PREFIX = '';</script>
-<script src="../assets/data/data.js"></script>
-<script src="../assets/js/utils.js"></script>
-<script src="../assets/js/storage.js"></script>
-<script src="../assets/js/theme.js"></script>
-<script src="../assets/js/chart.js"></script>
-<script src="../assets/js/achievement.js"></script>
-<script src="../assets/js/modal.js"></script>
-<script src="../assets/js/command.js"></script>
-<script src="../assets/js/search.js"></script>
-<script src="../assets/js/app.js"></script>
-<script src="../assets/js/dashboard.js"></script>
-</body>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      window.CC_PAGE_ID = "dashboard";
+      window.CC_PAGE_PREFIX = "";
+    </script>
+    <script src="../assets/data/data.js"></script>
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/chart.js"></script>
+    <script src="../assets/js/achievement.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/command.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+  </body>
 </html>

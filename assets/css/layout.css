@@ -266,6 +266,28 @@
   gap: var(--space-3);
 }
 
+.view-all {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600 !important;
+}
+
+.view-all i {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.25s ease;
+}
+
+.view-all:hover i {
+  transform: translateX(5px);
+}
+
+.footer__brand-col p {
+  max-width: 320px;
+  line-height: 1.7;
+}
+
 /* Responsive container padding */
 @media (max-width: 640px) {
   .container {

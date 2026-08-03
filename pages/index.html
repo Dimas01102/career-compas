@@ -1,319 +1,518 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Career Compass Build Your Career Step by Step</title>
-<meta name="description" content="Career Compass helps students, graduates, and career switchers generate a structured, interactive learning roadmap for any tech career." />
-<link rel="stylesheet" href="../assets/css/variables.css" />
-<link rel="stylesheet" href="../assets/css/themes.css" />
-<link rel="stylesheet" href="../assets/css/base.css" />
-<link rel="stylesheet" href="../assets/css/layout.css" />
-<link rel="stylesheet" href="../assets/css/components.css" />
-<link rel="stylesheet" href="../assets/css/animations.css" />
-<link rel="stylesheet" href="../assets/css/utilities.css" />
-<link rel="stylesheet" href="../assets/css/pages.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-<div class="scroll-progress"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career Compass Build Your Career Step by Step</title>
+    <meta
+      name="description"
+      content="Career Compass helps students, graduates, and career switchers generate a structured, interactive learning roadmap for any tech career."
+    />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/themes.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+    <link rel="stylesheet" href="../assets/css/utilities.css" />
+    <link rel="stylesheet" href="../assets/css/pages.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
 
-<header class="navbar">
-  <div class="container navbar__inner">
-    <a href="index.html" class="navbar__brand"><i data-lucide="compass" class="icon"></i> Career Compass</a>
-    <nav class="navbar__links" aria-label="Primary">
-      <a href="index.html" class="navbar__link" data-page="home">Home</a>
-      <a href="career.html" class="navbar__link" data-page="careers">Explorer</a>
-      <a href="dashboard.html" class="navbar__link" data-page="dashboard">Dashboard</a>
-      <a href="achievements.html" class="navbar__link" data-page="achievements">Achievements</a>
-      <a href="resources.html" class="navbar__link" data-page="resources">Resources</a>
-    </nav>
-    <div class="navbar__actions">
-      <button class="btn btn--secondary btn--sm" data-action="open-command" aria-label="Open command palette">
-        <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
-      </button>
-      <button class="theme-toggle" data-action="toggle-theme" aria-label="Toggle dark mode">
-        <i data-lucide="sun" class="icon icon-sun"></i>
-        <i data-lucide="moon" class="icon icon-moon"></i>
-      </button>
-      <button class="navbar__toggle" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu" class="icon"></i></button>
-    </div>
-  </div>
-</header>
-<div class="mobile-nav">
-  <a class="mobile-nav__link" href="index.html">Home</a>
-  <a class="mobile-nav__link" href="career.html">Explorer</a>
-  <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
-  <a class="mobile-nav__link" href="achievements.html">Achievements</a>
-  <a class="mobile-nav__link" href="resources.html">Resources</a>
-</div>
-
-<main class="page-main">
-
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero__grid">
-      <div class="animate-slide-up">
-        <span class="hero__badge"><i data-lucide="sparkles" class="icon"></i> Free · No sign-up required</span>
-        <h1 class="hero__title">Build Your Career<br>Step by Step.</h1>
-        <p class="hero__desc">Career Compass turns "I want to become a developer" into a structured, trackable roadmap with stages, resources, projects, and progress that lives right in your browser.</p>
-        <div class="hero__actions">
-          <a href="career.html" class="btn btn--primary btn--lg">Explore Careers <i data-lucide="arrow-right" class="icon"></i></a>
-          <a href="dashboard.html" class="btn btn--secondary btn--lg">View Dashboard</a>
-        </div>
-        <div class="hero__proof">
-          <span><strong style="color:var(--color-text-primary)">12</strong> career paths</span>
-          <span class="divider" style="width:1px;height:16px;"></span>
-          <span><strong style="color:var(--color-text-primary)">90+</strong> curated stages</span>
-          <span class="divider" style="width:1px;height:16px;"></span>
-          <span><strong style="color:var(--color-text-primary)">100%</strong> stored locally</span>
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__brand"
+          ><i data-lucide="compass" class="icon"></i> Career Compass</a
+        >
+        <nav class="navbar__links" aria-label="Primary">
+          <a href="index.html" class="navbar__link" data-page="home">Home</a>
+          <a href="career.html" class="navbar__link" data-page="careers"
+            >Explorer</a
+          >
+          <a href="dashboard.html" class="navbar__link" data-page="dashboard"
+            >Dashboard</a
+          >
+          <a
+            href="achievements.html"
+            class="navbar__link"
+            data-page="achievements"
+            >Achievements</a
+          >
+          <a href="resources.html" class="navbar__link" data-page="resources"
+            >Resources</a
+          >
+        </nav>
+        <div class="navbar__actions">
+          <button
+            class="btn btn--secondary btn--sm"
+            data-action="open-command"
+            aria-label="Open command palette"
+          >
+            <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
+          </button>
+          <button
+            class="theme-toggle"
+            data-action="toggle-theme"
+            aria-label="Toggle dark mode"
+          >
+            <i data-lucide="sun" class="icon icon-sun"></i>
+            <i data-lucide="moon" class="icon icon-moon"></i>
+          </button>
+          <button
+            class="navbar__toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" class="icon"></i>
+          </button>
         </div>
       </div>
-      <div class="hero__panel animate-scale-in">
-        <div class="hero__panel-head">
-          <div>
-            <div class="text-small" style="font-weight:600;">Frontend Developer</div>
-            <div class="text-xs text-secondary">Roadmap preview</div>
+    </header>
+    <div class="mobile-nav">
+      <a class="mobile-nav__link" href="index.html">Home</a>
+      <a class="mobile-nav__link" href="career.html">Explorer</a>
+      <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
+      <a class="mobile-nav__link" href="achievements.html">Achievements</a>
+      <a class="mobile-nav__link" href="resources.html">Resources</a>
+    </div>
+
+    <main class="page-main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="animate-slide-up">
+            <span class="hero__badge"
+              ><i data-lucide="sparkles" class="icon"></i> Free · No sign-up
+              required</span
+            >
+            <h1 class="hero__title">Build Your Career<br />Step by Step.</h1>
+            <p class="hero__desc">
+              Career Compass turns "I want to become a developer" into a
+              structured, trackable roadmap with stages, resources, projects,
+              and progress that lives right in your browser.
+            </p>
+            <div class="hero__actions">
+              <a href="career.html" class="btn btn--primary btn--lg"
+                >Explore Careers <i data-lucide="arrow-right" class="icon"></i
+              ></a>
+              <a href="dashboard.html" class="btn btn--secondary btn--lg"
+                >View Dashboard</a
+              >
+            </div>
+            <div class="hero__proof">
+              <span
+                ><strong style="color: var(--color-text-primary)">12</strong>
+                career paths</span
+              >
+              <span class="divider" style="width: 1px; height: 16px"></span>
+              <span
+                ><strong style="color: var(--color-text-primary)">90+</strong>
+                curated stages</span
+              >
+              <span class="divider" style="width: 1px; height: 16px"></span>
+              <span
+                ><strong style="color: var(--color-text-primary)">100%</strong>
+                stored locally</span
+              >
+            </div>
           </div>
-          <span class="badge badge--accent">50% complete</span>
+          <div class="hero__panel animate-scale-in">
+            <div class="hero__panel-head">
+              <div>
+                <div class="text-small" style="font-weight: 600">
+                  Frontend Developer
+                </div>
+                <div class="text-xs text-secondary">Roadmap preview</div>
+              </div>
+              <span class="badge badge--accent">50% complete</span>
+            </div>
+            <div id="hero-panel-stages"></div>
+            <a
+              href="roadmap.html?career=frontend"
+              class="btn btn--secondary btn--block mt-4"
+              >Continue roadmap</a
+            >
+          </div>
         </div>
-        <div id="hero-panel-stages"></div>
-        <a href="roadmap.html?career=frontend" class="btn btn--secondary btn--block mt-4">Continue roadmap</a>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- Logos -->
-  <section class="logos">
-    <div class="container logos__row">
-      <span class="logos__label">Trusted by self-taught learners at</span>
-      <span class="logos__label">Bootcamps</span>
-      <span class="logos__label">Universities</span>
-      <span class="logos__label">Career-switch programs</span>
-      <span class="logos__label">Study groups</span>
-    </div>
-  </section>
+      <!-- Logos -->
+      <section class="logos">
+        <div class="container logos__row">
+          <span class="logos__label">Trusted by self-taught learners at</span>
+          <span class="logos__label">Bootcamps</span>
+          <span class="logos__label">Universities</span>
+          <span class="logos__label">Career-switch programs</span>
+          <span class="logos__label">Study groups</span>
+        </div>
+      </section>
 
-  <!-- Features -->
-  <section class="section" id="features">
-    <div class="container">
-      <div class="section__head">
-        <span class="section__eyebrow">Features</span>
-        <h2>Everything a self-directed learner needs</h2>
-      </div>
-      <div class="feature-grid stagger">
-        <div class="card feature-card">
-          <div class="feature-card__icon"><i data-lucide="route" class="icon"></i></div>
-          <div class="feature-card__title">Interactive Roadmaps</div>
-          <p class="feature-card__desc">Step-by-step timelines broken into stages with resources, projects, and estimated hours.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="feature-card__icon"><i data-lucide="bar-chart-3" class="icon"></i></div>
-          <div class="feature-card__title">Progress Tracking</div>
-          <p class="feature-card__desc">Checklists and dashboards that show exactly how far you've come and what's next.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="feature-card__icon"><i data-lucide="trophy" class="icon"></i></div>
-          <div class="feature-card__title">Achievements</div>
-          <p class="feature-card__desc">Unlock badges as you hit milestones, from your first skill to a finished roadmap.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="feature-card__icon"><i data-lucide="search" class="icon"></i></div>
-          <div class="feature-card__title">Search &amp; Filter</div>
-          <p class="feature-card__desc">Find careers and resources fast with live search, category chips, and a command palette.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="feature-card__icon"><i data-lucide="moon" class="icon"></i></div>
-          <div class="feature-card__title">Dark Mode</div>
-          <p class="feature-card__desc">A carefully tuned dark theme that respects the same design system as light mode.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="feature-card__icon"><i data-lucide="database" class="icon"></i></div>
-          <div class="feature-card__title">Local-First Storage</div>
-          <p class="feature-card__desc">No accounts, no servers. Your progress is saved privately in your own browser.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- How it works -->
-  <section class="section section--tight" style="background:var(--color-bg-secondary);">
-    <div class="container">
-      <div class="section__head">
-        <span class="section__eyebrow">How it works</span>
-        <h2>From dream career to daily plan</h2>
-      </div>
-      <div class="steps-row stagger">
-        <div class="card step-item">
-          <div class="step-item__num">01</div>
-          <div class="step-item__title">Pick a career</div>
-          <p class="step-item__desc">Browse 12 tech career paths, each with salary range, duration, and difficulty.</p>
-        </div>
-        <div class="card step-item">
-          <div class="step-item__num">02</div>
-          <div class="step-item__title">Follow the roadmap</div>
-          <p class="step-item__desc">Work through ordered stages, each with resources and hands-on projects.</p>
-        </div>
-        <div class="card step-item">
-          <div class="step-item__num">03</div>
-          <div class="step-item__title">Track your progress</div>
-          <p class="step-item__desc">Check off stages and watch your dashboard update in real time.</p>
-        </div>
-        <div class="card step-item">
-          <div class="step-item__num">04</div>
-          <div class="step-item__title">Unlock achievements</div>
-          <p class="step-item__desc">Earn badges for milestones and build a streak of consistent learning.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Career categories -->
-  <section class="section">
-    <div class="container">
-      <div class="section__head flex items-center justify-between w-full" style="max-width:100%;">
-        <div>
-          <span class="section__eyebrow">Career paths</span>
-          <h2>Choose where you're headed</h2>
-        </div>
-        <a href="career.html" class="btn btn--secondary">View all careers</a>
-      </div>
-      <div class="category-scroll stagger" id="category-grid"></div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="section section--tight" style="background:var(--color-bg-secondary);">
-    <div class="container">
-      <div class="section__head">
-        <span class="section__eyebrow">Testimonials</span>
-        <h2>Learners who found their footing</h2>
-      </div>
-      <div class="testimonial-grid stagger">
-        <div class="card testimonial-card">
-          <p class="testimonial-card__quote">"Having the roadmap broken into stages with actual project ideas made it so much easier to stay consistent."</p>
-          <div class="testimonial-card__person">
-            <div class="testimonial-card__avatar">RA</div>
-            <div>
-              <div class="testimonial-card__name">Rania A.</div>
-              <div class="testimonial-card__role">Career switcher, ex-marketing</div>
+      <!-- Features -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">Features</span>
+            <h2>Everything a self-directed learner needs</h2>
+          </div>
+          <div class="feature-grid stagger">
+            <div class="card feature-card">
+              <div class="feature-card__icon">
+                <i data-lucide="route" class="icon"></i>
+              </div>
+              <div class="feature-card__title">Interactive Roadmaps</div>
+              <p class="feature-card__desc">
+                Step-by-step timelines broken into stages with resources,
+                projects, and estimated hours.
+              </p>
+            </div>
+            <div class="card feature-card">
+              <div class="feature-card__icon">
+                <i data-lucide="bar-chart-3" class="icon"></i>
+              </div>
+              <div class="feature-card__title">Progress Tracking</div>
+              <p class="feature-card__desc">
+                Checklists and dashboards that show exactly how far you've come
+                and what's next.
+              </p>
+            </div>
+            <div class="card feature-card">
+              <div class="feature-card__icon">
+                <i data-lucide="trophy" class="icon"></i>
+              </div>
+              <div class="feature-card__title">Achievements</div>
+              <p class="feature-card__desc">
+                Unlock badges as you hit milestones, from your first skill to a
+                finished roadmap.
+              </p>
+            </div>
+            <div class="card feature-card">
+              <div class="feature-card__icon">
+                <i data-lucide="search" class="icon"></i>
+              </div>
+              <div class="feature-card__title">Search &amp; Filter</div>
+              <p class="feature-card__desc">
+                Find careers and resources fast with live search, category
+                chips, and a command palette.
+              </p>
+            </div>
+            <div class="card feature-card">
+              <div class="feature-card__icon">
+                <i data-lucide="moon" class="icon"></i>
+              </div>
+              <div class="feature-card__title">Dark Mode</div>
+              <p class="feature-card__desc">
+                A carefully tuned dark theme that respects the same design
+                system as light mode.
+              </p>
+            </div>
+            <div class="card feature-card">
+              <div class="feature-card__icon">
+                <i data-lucide="database" class="icon"></i>
+              </div>
+              <div class="feature-card__title">Local-First Storage</div>
+              <p class="feature-card__desc">
+                No accounts, no servers. Your progress is saved privately in
+                your own browser.
+              </p>
             </div>
           </div>
         </div>
-        <div class="card testimonial-card">
-          <p class="testimonial-card__quote">"The dashboard is what kept me coming back seeing the streak and hours logged is oddly motivating."</p>
-          <div class="testimonial-card__person">
-            <div class="testimonial-card__avatar">DP</div>
-            <div>
-              <div class="testimonial-card__name">Dwi P.</div>
-              <div class="testimonial-card__role">University student, TRPL</div>
+      </section>
+
+      <!-- How it works -->
+      <section
+        class="section section--tight"
+        style="background: var(--color-bg-secondary)"
+      >
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">How it works</span>
+            <h2>From dream career to daily plan</h2>
+          </div>
+          <div class="steps-row stagger">
+            <div class="card step-item">
+              <div class="step-item__num">01</div>
+              <div class="step-item__title">Pick a career</div>
+              <p class="step-item__desc">
+                Browse 12 tech career paths, each with salary range, duration,
+                and difficulty.
+              </p>
+            </div>
+            <div class="card step-item">
+              <div class="step-item__num">02</div>
+              <div class="step-item__title">Follow the roadmap</div>
+              <p class="step-item__desc">
+                Work through ordered stages, each with resources and hands-on
+                projects.
+              </p>
+            </div>
+            <div class="card step-item">
+              <div class="step-item__num">03</div>
+              <div class="step-item__title">Track your progress</div>
+              <p class="step-item__desc">
+                Check off stages and watch your dashboard update in real time.
+              </p>
+            </div>
+            <div class="card step-item">
+              <div class="step-item__num">04</div>
+              <div class="step-item__title">Unlock achievements</div>
+              <p class="step-item__desc">
+                Earn badges for milestones and build a streak of consistent
+                learning.
+              </p>
             </div>
           </div>
         </div>
-        <div class="card testimonial-card">
-          <p class="testimonial-card__quote">"I used it to plan a cloud engineering path after two years as a backend dev. The stage-by-stage structure just works."</p>
-          <div class="testimonial-card__person">
-            <div class="testimonial-card__avatar">JT</div>
+      </section>
+
+      <!-- Career categories -->
+      <section class="section">
+        <div class="container">
+          <div
+            class="section__head flex items-center justify-between w-full"
+            style="max-width: 100%"
+          >
             <div>
-              <div class="testimonial-card__name">Jordan T.</div>
-              <div class="testimonial-card__role">Backend developer</div>
+              <span class="section__eyebrow">Career paths</span>
+              <h2>Choose where you're headed</h2>
+            </div>
+            <a href="career.html" class="btn btn--secondary"
+              >View all careers</a
+            >
+          </div>
+          <div class="category-scroll stagger" id="category-grid"></div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section
+        class="section section--tight"
+        style="background: var(--color-bg-secondary)"
+      >
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">Testimonials</span>
+            <h2>Learners who found their footing</h2>
+          </div>
+          <div class="testimonial-grid stagger">
+            <div class="card testimonial-card">
+              <p class="testimonial-card__quote">
+                "Having the roadmap broken into stages with actual project ideas
+                made it so much easier to stay consistent."
+              </p>
+              <div class="testimonial-card__person">
+                <div class="testimonial-card__avatar">RA</div>
+                <div>
+                  <div class="testimonial-card__name">Rania A.</div>
+                  <div class="testimonial-card__role">
+                    Career switcher, ex-marketing
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card testimonial-card">
+              <p class="testimonial-card__quote">
+                "The dashboard is what kept me coming back seeing the streak and
+                hours logged is oddly motivating."
+              </p>
+              <div class="testimonial-card__person">
+                <div class="testimonial-card__avatar">DP</div>
+                <div>
+                  <div class="testimonial-card__name">Dwi P.</div>
+                  <div class="testimonial-card__role">
+                    University student, TRPL
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card testimonial-card">
+              <p class="testimonial-card__quote">
+                "I used it to plan a cloud engineering path after two years as a
+                backend dev. The stage-by-stage structure just works."
+              </p>
+              <div class="testimonial-card__person">
+                <div class="testimonial-card__avatar">JT</div>
+                <div>
+                  <div class="testimonial-card__name">Jordan T.</div>
+                  <div class="testimonial-card__role">Backend developer</div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">FAQ</span>
+            <h2>Common questions</h2>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-item__q">
+                Is Career Compass free to use?
+                <i data-lucide="plus" class="icon"></i>
+              </button>
+              <div class="faq-item__a">
+                <p>
+                  Yes everything is free, with no account or sign-up required.
+                  Your progress is saved locally in your browser.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">
+                Where is my data stored? <i data-lucide="plus" class="icon"></i>
+              </button>
+              <div class="faq-item__a">
+                <p>
+                  All progress, achievements, and settings are saved with
+                  LocalStorage directly in your browser. Nothing is sent to a
+                  server.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">
+                Will I lose progress if I clear my browser data?
+                <i data-lucide="plus" class="icon"></i>
+              </button>
+              <div class="faq-item__a">
+                <p>
+                  Yes. Since everything is stored locally, clearing site data or
+                  switching browsers will reset your progress. Use the export
+                  feature on the Dashboard to back it up first.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">
+                Can I follow more than one roadmap at once?
+                <i data-lucide="plus" class="icon"></i>
+              </button>
+              <div class="faq-item__a">
+                <p>
+                  Absolutely. Progress is tracked separately per career, so you
+                  can explore several paths in parallel.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-item__q">
+                How do I open the command palette?
+                <i data-lucide="plus" class="icon"></i>
+              </button>
+              <div class="faq-item__a">
+                <p>
+                  Press <kbd>Ctrl</kbd> + <kbd>K</kbd> (or <kbd>Cmd</kbd> +
+                  <kbd>K</kbd> on Mac) anywhere in the app to jump between pages
+                  or run quick actions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section">
+        <div class="container">
+          <div class="cta-band">
+            <h2>Ready to map your next career move?</h2>
+            <p>
+              Pick a path, start with stage one, and let your dashboard track
+              the rest.
+            </p>
+            <a href="career.html" class="btn btn--secondary btn--lg"
+              >Get started free</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__top">
+        <!-- Brand -->
+        <div class="footer__brand-col">
+          <div class="footer__brand">
+            <i data-lucide="compass" class="icon"></i>
+            <span>Career Compass</span>
+          </div>
+
+          <p class="text-small">
+            Build your career step by step with structured learning roadmaps,
+            progress tracking, and curated resources to help you achieve your
+            goals.
+          </p>
+        </div>
+
+        <!-- Product -->
+        <div class="footer__col">
+          <div class="footer__col-title">Product</div>
+
+          <a href="career.html">Career Explorer</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="resources.html">Resources</a>
+        </div>
+
+        <!-- Popular Careers -->
+        <div class="footer__col">
+          <div class="footer__col-title">Popular Careers</div>
+
+          <a href="roadmap.html?career=frontend">Frontend Developer</a>
+          <a href="roadmap.html?career=backend">Backend Developer</a>
+          <a href="roadmap.html?career=ai-engineer">AI Engineer</a>
+
+          <a href="career.html" class="view-all">
+            View All
+            <i data-lucide="chevron-right"></i>
+          </a>
+        </div>
+
+        <!-- Support -->
+        <div class="footer__col">
+          <div class="footer__col-title">Support</div>
+
+          <a href="index.html#faq">FAQ</a>
+          <a href="resources.html">Learning Resources</a>
+          <a href="404.html">Report an Issue</a>
+        </div>
       </div>
-    </div>
-  </section>
 
-  <!-- FAQ -->
-  <section class="section" id="faq">
-    <div class="container">
-      <div class="section__head">
-        <span class="section__eyebrow">FAQ</span>
-        <h2>Common questions</h2>
+      <div class="container footer__bottom">
+        <span>
+          © <span data-year></span> Career Compass. All rights reserved.
+        </span>
+
+        <span> Built with HTML5, CSS3 & Vanilla JavaScript. </span>
       </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-item__q">Is Career Compass free to use? <i data-lucide="plus" class="icon"></i></button>
-          <div class="faq-item__a"><p>Yes everything is free, with no account or sign-up required. Your progress is saved locally in your browser.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__q">Where is my data stored? <i data-lucide="plus" class="icon"></i></button>
-          <div class="faq-item__a"><p>All progress, achievements, and settings are saved with LocalStorage directly in your browser. Nothing is sent to a server.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__q">Will I lose progress if I clear my browser data? <i data-lucide="plus" class="icon"></i></button>
-          <div class="faq-item__a"><p>Yes. Since everything is stored locally, clearing site data or switching browsers will reset your progress. Use the export feature on the Dashboard to back it up first.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__q">Can I follow more than one roadmap at once? <i data-lucide="plus" class="icon"></i></button>
-          <div class="faq-item__a"><p>Absolutely. Progress is tracked separately per career, so you can explore several paths in parallel.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-item__q">How do I open the command palette? <i data-lucide="plus" class="icon"></i></button>
-          <div class="faq-item__a"><p>Press <kbd>Ctrl</kbd> + <kbd>K</kbd> (or <kbd>Cmd</kbd> + <kbd>K</kbd> on Mac) anywhere in the app to jump between pages or run quick actions.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </footer>
 
-  <!-- CTA -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-band">
-        <h2>Ready to map your next career move?</h2>
-        <p>Pick a path, start with stage one, and let your dashboard track the rest.</p>
-        <a href="career.html" class="btn btn--secondary btn--lg">Get started free</a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="container footer__top">
-    <div>
-      <div class="footer__brand"><i data-lucide="compass" class="icon"></i> Career Compass</div>
-      <p class="text-small">Build your career step by step, with a roadmap that fits how you actually learn.</p>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Product</div>
-      <a href="career.html">Career Explorer</a>
-      <a href="dashboard.html">Dashboard</a>
-      <a href="achievements.html">Achievements</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Careers</div>
-      <a href="roadmap.html?career=frontend">Frontend Developer</a>
-      <a href="roadmap.html?career=backend">Backend Developer</a>
-      <a href="roadmap.html?career=ai-engineer">AI Engineer</a>
-      <a href="career.html">View all →</a>
-    </div>
-    <div class="footer__col">
-      <div class="footer__col-title">Support</div>
-      <a href="index.html#faq">FAQ</a>
-      <a href="404.html">Report an issue</a>
-    </div>
-  </div>
-  <div class="container footer__bottom">
-    <span>© <span data-year></span> Career Compass. All progress stays on your device.</span>
-    <span>Built with HTML, CSS &amp; vanilla JavaScript.</span>
-  </div>
-</footer>
-
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>window.CC_PAGE_ID = 'home'; window.CC_PAGE_PREFIX = '';</script>
-<script src="../assets/data/data.js"></script>
-<script src="../assets/js/utils.js"></script>
-<script src="../assets/js/storage.js"></script>
-<script src="../assets/js/theme.js"></script>
-<script src="../assets/js/chart.js"></script>
-<script src="../assets/js/achievement.js"></script>
-<script src="../assets/js/modal.js"></script>
-<script src="../assets/js/command.js"></script>
-<script src="../assets/js/search.js"></script>
-<script src="../assets/js/app.js"></script>
-<script src="../assets/js/home.js"></script>
-</body>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      window.CC_PAGE_ID = "home";
+      window.CC_PAGE_PREFIX = "";
+    </script>
+    <script src="../assets/data/data.js"></script>
+    <script src="../assets/js/utils.js"></script>
+    <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/chart.js"></script>
+    <script src="../assets/js/achievement.js"></script>
+    <script src="../assets/js/modal.js"></script>
+    <script src="../assets/js/command.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/home.js"></script>
+  </body>
 </html>
