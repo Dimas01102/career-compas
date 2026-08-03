@@ -7,7 +7,7 @@ const AchievementsPage = {
     const unlocked = CCData.getAchievements();
     const grid = document.getElementById('achievement-grid');
     const unlockedCount = Object.values(unlocked).filter((a) => a.unlocked).length;
-    document.getElementById('achievement-count').textContent = `${unlockedCount} / ${Achievements.defs.length} unlocked`;
+    document.getElementById('achievement-count').textContent = `${unlockedCount} / ${Achievements.defs.length} terbuka`;
     const overallPct = Math.round((unlockedCount / Achievements.defs.length) * 100);
     document.getElementById('achievement-progress-fill').style.width = `${overallPct}%`;
 
@@ -20,7 +20,7 @@ const AchievementsPage = {
           <div class="achievement__icon">${iconMarkup(isUnlocked ? def.icon : 'lock', 'icon')}</div>
           <div class="achievement__title">${def.title}</div>
           <div class="achievement__desc">${def.desc}</div>
-          ${isUnlocked ? `<div class="achievement__date">Unlocked ${formatDate(state.unlockedAt)}</div>` : `<span class="badge badge--neutral">Locked</span>`}
+          ${isUnlocked ? `<div class="achievement__date">Terbuka ${formatDate(state.unlockedAt)}</div>` : `<span class="badge badge--neutral">Terkunci</span>`}
         </div>
       `;
       })

@@ -9,14 +9,14 @@ const Modal = {
       <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal__head">
           <h3 id="modal-title"></h3>
-          <button class="btn btn--ghost btn--icon" data-modal-close aria-label="Close dialog">
+          <button class="btn btn--ghost btn--icon" data-modal-close aria-label="Tutup dialog">
             <i data-lucide="x" class="icon"></i>
           </button>
         </div>
         <p class="modal__body-text text-small"></p>
         <div class="modal__actions">
-          <button class="btn btn--secondary" data-modal-cancel>Cancel</button>
-          <button class="btn btn--danger" data-modal-confirm>Confirm</button>
+          <button class="btn btn--secondary" data-modal-cancel>Batal</button>
+          <button class="btn btn--danger" data-modal-confirm>Konfirmasi</button>
         </div>
       </div>
     `;
@@ -34,7 +34,7 @@ const Modal = {
     return overlay;
   },
 
-  confirm({ title, body, confirmLabel = 'Confirm', danger = true, onConfirm }) {
+  confirm({ title, body, confirmLabel = 'Konfirmasi', danger = true, onConfirm }) {
     const overlay = this.ensure();
     overlay.querySelector('#modal-title').textContent = title;
     overlay.querySelector('.modal__body-text').textContent = body;

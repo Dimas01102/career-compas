@@ -7,6 +7,7 @@ const App = {
     CommandPalette.init();
     this.initFAQ();
     this.initYear();
+    this.initProgressiveDisclosure();
     refreshIcons();
   },
 
@@ -61,6 +62,27 @@ const App = {
 
   initYear() {
     document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+  },
+
+  initProgressiveDisclosure() {
+    document.querySelectorAll('.navbar__link, .mobile-nav__link, .category-pill, [data-progressive-nav]').forEach((el) => {
+      el.addEventListener('click', () => {
+        if (!CCData.isCmdkHintShown()) CCData.incrementNavCount();
+      });
+    });
+ 
+    const threshold = 3;
+    if (!CCData.isCmdkHintShown() && CCData.getNavCount() >= threshold) {
+      setTimeout(() => {
+        showToast({
+          type: 'info',
+          title: 'Tips: navigasi lebih cepat',
+          desc: 'Tekan Ctrl+K (atau Cmd+K di Mac) kapan saja untuk lompat ke halaman mana pun tanpa klik.',
+          duration: 6000,
+        });
+        CCData.markCmdkHintShown();
+      }, 900);
+    }
   },
 };
 

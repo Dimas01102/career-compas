@@ -13,7 +13,7 @@ const ChartUtil = {
     return { ctx, w: rect.width, h: rect.height };
   },
 
-  /** Bar chart: data = [{ label, value }] */
+  /** Bar chart data = [{ label, value }] */
   bar(canvas, data, { color, max } = {}) {
     const { ctx, w, h } = this.setupCanvas(canvas);
     ctx.clearRect(0, 0, w, h);
@@ -110,7 +110,7 @@ const ChartUtil = {
     data.forEach((d, i) => ctx.fillText(d.label, points[i].x, h - 6));
   },
 
-  /** Donut chart: data = [{ label, value, color }] */
+  /** Donut chart data = [{ label, value, color }] */
   donut(canvas, data) {
     const { ctx, w, h } = this.setupCanvas(canvas);
     ctx.clearRect(0, 0, w, h);

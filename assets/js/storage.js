@@ -7,7 +7,7 @@ const Storage = {
       if (raw === null) return fallback;
       return JSON.parse(raw);
     } catch (e) {
-      console.warn('Storage.get failed for', key, e);
+      console.warn('Storage.get gagal untuk', key, e);
       return fallback;
     }
   },
@@ -16,7 +16,7 @@ const Storage = {
       localStorage.setItem(STORAGE_PREFIX + key, JSON.stringify(value));
       return true;
     } catch (e) {
-      console.warn('Storage.set failed for', key, e);
+      console.warn('Storage.set gagal untuk', key, e);
       return false;
     }
   },
@@ -30,7 +30,7 @@ const Storage = {
   },
 };
 
-/* ---------- Domain helpers ---------- */
+/* ---------- Helper domain ---------- */
 
 const CCData = {
   getTheme() { return Storage.get('theme', 'light'); },
@@ -56,7 +56,7 @@ const CCData = {
     };
     Storage.set('progress', all);
     if (completed) {
-      this.logActivity('stage', `Completed "${stageId}"`, careerId);
+      this.logActivity('stage', `Menyelesaikan "${stageId}"`, careerId);
     }
     return all[careerId];
   },
@@ -95,7 +95,7 @@ const CCData = {
     if (all[id] && all[id].unlocked) return false;
     all[id] = { unlocked: true, unlockedAt: new Date().toISOString() };
     Storage.set('achievements', all);
-    this.logActivity('achievement', `Unlocked achievement`, id);
+    this.logActivity('achievement', `Membuka pencapaian`, id);
     return true;
   },
 
@@ -123,6 +123,15 @@ const CCData = {
     }
     return streak;
   },
+
+  getNavCount() { return Storage.get('navCount', 0); },
+  incrementNavCount() {
+    const next = this.getNavCount() + 1;
+    Storage.set('navCount', next);
+    return next;
+  },
+  isCmdkHintShown() { return Storage.get('cmdkHintShown', false); },
+  markCmdkHintShown() { Storage.set('cmdkHintShown', true); },
 
   resetAll() {
     Storage.clearAll();

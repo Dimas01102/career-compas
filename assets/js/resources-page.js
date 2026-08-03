@@ -28,13 +28,13 @@ const ResourcesPage = {
       .map((r) => `
       <article class="card card--hover resource-card animate-slide-up">
         <div class="resource-card__head">
-          <span class="badge badge--accent">${iconMarkup(iconFor[r.category] || 'link', 'icon')} ${r.category}</span>
+          <span class="badge badge--accent">${iconMarkup(iconFor[r.category] || 'link', 'icon')} ${labelCategory(r.category)}</span>
         </div>
         <h3 class="resource-card__title">${r.title}</h3>
         <p class="resource-card__desc">${r.description}</p>
         <div class="resource-card__foot">
           <a class="btn btn--secondary btn--sm" href="${r.url}" target="_blank" rel="noopener">
-            Visit <i data-lucide="arrow-up-right" class="icon"></i>
+            Kunjungi <i data-lucide="arrow-up-right" class="icon"></i>
           </a>
         </div>
       </article>

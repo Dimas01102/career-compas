@@ -3,9 +3,9 @@ const CAREERS_DATA = [
     "id": "frontend",
     "name": "Frontend Developer",
     "icon": "layout-template",
-    "description": "Build the interfaces people touch every day turning designs into fast, accessible, interactive experiences in the browser.",
-    "salary": "$55k – $110k",
-    "duration": "4–6 months",
+    "description": "Membangun antarmuka yang disentuh orang setiap hari mengubah desain menjadi pengalaman interaktif yang cepat dan mudah diakses di browser.",
+    "salary": "$55rb – $110rb",
+    "duration": "4–6 bulan",
     "difficulty": "Beginner",
     "stages": 10
   },
@@ -13,9 +13,9 @@ const CAREERS_DATA = [
     "id": "backend",
     "name": "Backend Developer",
     "icon": "server",
-    "description": "Design the systems behind the interface APIs, databases, and business logic that keep products running reliably.",
-    "salary": "$60k – $120k",
-    "duration": "5–7 months",
+    "description": "Merancang sistem di balik layar API, database, dan logika bisnis yang membuat produk tetap berjalan andal.",
+    "salary": "$60rb – $120rb",
+    "duration": "5–7 bulan",
     "difficulty": "Intermediate",
     "stages": 9
   },
@@ -23,9 +23,9 @@ const CAREERS_DATA = [
     "id": "fullstack",
     "name": "Full Stack Developer",
     "icon": "layers",
-    "description": "Own the whole product from database schema to the pixel on screen. Broad, versatile, and always in demand.",
-    "salary": "$65k – $130k",
-    "duration": "7–9 months",
+    "description": "Menguasai seluruh produk dari skema database sampai piksel di layar. Serbaguna dan selalu dicari.",
+    "salary": "$65rb – $130rb",
+    "duration": "7–9 bulan",
     "difficulty": "Intermediate",
     "stages": 9
   },
@@ -33,9 +33,9 @@ const CAREERS_DATA = [
     "id": "uiux",
     "name": "UI/UX Designer",
     "icon": "pen-tool",
-    "description": "Research how people think, then shape products around it wireframes, prototypes, and interfaces that feel obvious.",
-    "salary": "$50k - $105k",
-    "duration": "4-6 months",
+    "description": "Meneliti cara orang berpikir, lalu membentuk produk berdasarkan itu wireframe, prototipe, dan antarmuka yang terasa jelas dengan sendirinya.",
+    "salary": "$50rb – $105rb",
+    "duration": "4–6 bulan",
     "difficulty": "Beginner",
     "stages": 7
   },
@@ -43,9 +43,9 @@ const CAREERS_DATA = [
     "id": "mobile",
     "name": "Mobile Developer",
     "icon": "smartphone",
-    "description": "Build native and cross-platform apps that live in people's pockets, optimized for touch, speed, and offline use.",
-    "salary": "$60k - $125k",
-    "duration": "5-7 months",
+    "description": "Membangun aplikasi native dan cross-platform yang hidup di saku orang, dioptimalkan untuk sentuhan, kecepatan, dan penggunaan offline.",
+    "salary": "$60rb – $125rb",
+    "duration": "5–7 bulan",
     "difficulty": "Intermediate",
     "stages": 8
   },
@@ -53,9 +53,9 @@ const CAREERS_DATA = [
     "id": "cloud",
     "name": "Cloud Engineer",
     "icon": "cloud",
-    "description": "Design and operate infrastructure that scales provisioning, networking, and reliability across cloud platforms.",
-    "salary": "$70k - $135k",
-    "duration": "6-8 months",
+    "description": "Merancang dan mengoperasikan infrastruktur yang scalable provisioning, jaringan, dan keandalan di berbagai platform cloud.",
+    "salary": "$70rb – $135rb",
+    "duration": "6–8 bulan",
     "difficulty": "Advanced",
     "stages": 8
   },
@@ -63,9 +63,9 @@ const CAREERS_DATA = [
     "id": "cybersecurity",
     "name": "Cyber Security Analyst",
     "icon": "shield",
-    "description": "Defend systems and data finding weaknesses before attackers do, and responding fast when something breaks.",
-    "salary": "$65k - $130k",
-    "duration": "6-9 months",
+    "description": "Melindungi sistem dan data menemukan celah sebelum diserang, dan merespons cepat saat ada insiden.",
+    "salary": "$65rb – $130rb",
+    "duration": "6–9 bulan",
     "difficulty": "Advanced",
     "stages": 8
   },
@@ -73,9 +73,9 @@ const CAREERS_DATA = [
     "id": "ai-engineer",
     "name": "AI Engineer",
     "icon": "brain-circuit",
-    "description": "Build applications powered by machine learning models from prompt design to production inference pipelines.",
-    "salary": "$75k - $150k",
-    "duration": "7-10 months",
+    "description": "Membangun aplikasi bertenaga machine learning mulai dari desain prompt sampai pipeline inferensi di production.",
+    "salary": "$75rb – $150rb",
+    "duration": "7–10 bulan",
     "difficulty": "Advanced",
     "stages": 9
   },
@@ -83,9 +83,9 @@ const CAREERS_DATA = [
     "id": "data-analyst",
     "name": "Data Analyst",
     "icon": "bar-chart-3",
-    "description": "Turn raw numbers into decisions cleaning data, building dashboards, and telling the story behind the metrics.",
-    "salary": "$50k - $100k",
-    "duration": "4-6 months",
+    "description": "Mengubah angka mentah menjadi keputusan membersihkan data, membangun dashboard, dan menceritakan kisah di balik metrik.",
+    "salary": "$50rb – $100rb",
+    "duration": "4–6 bulan",
     "difficulty": "Beginner",
     "stages": 7
   },
@@ -93,9 +93,9 @@ const CAREERS_DATA = [
     "id": "machine-learning",
     "name": "Machine Learning Engineer",
     "icon": "cpu",
-    "description": "Train, evaluate, and ship models at scale the math and the engineering discipline that makes it production-ready.",
-    "salary": "$80k - $155k",
-    "duration": "8-10 months",
+    "description": "Melatih, mengevaluasi, dan merilis model dalam skala besar perpaduan matematika dan disiplin engineering agar siap production.",
+    "salary": "$80rb – $155rb",
+    "duration": "8–10 bulan",
     "difficulty": "Advanced",
     "stages": 9
   },
@@ -103,9 +103,9 @@ const CAREERS_DATA = [
     "id": "devops",
     "name": "DevOps Engineer",
     "icon": "git-branch",
-    "description": "Bridge development and operations automated pipelines, monitoring, and infrastructure as code.",
-    "salary": "$70k - $135k",
-    "duration": "6-8 months",
+    "description": "Menjembatani development dan operasional pipeline otomatis, monitoring, dan infrastructure as code.",
+    "salary": "$70rb – $135rb",
+    "duration": "6–8 bulan",
     "difficulty": "Advanced",
     "stages": 8
   },
@@ -113,9 +113,9 @@ const CAREERS_DATA = [
     "id": "game-dev",
     "name": "Game Developer",
     "icon": "gamepad-2",
-    "description": "Build the worlds people play in gameplay systems, rendering, and the feel that keeps players coming back.",
-    "salary": "$55k - $115k",
-    "duration": "7-9 months",
+    "description": "Membangun dunia tempat orang bermain sistem gameplay, rendering, dan feel yang membuat pemain terus kembali.",
+    "salary": "$55rb – $115rb",
+    "duration": "7–9 bulan",
     "difficulty": "Intermediate",
     "stages": 8
   }
@@ -124,8 +124,8 @@ const ROADMAPS_DATA = {
   "frontend": [
     {
       "id": "html",
-      "title": "HTML Fundamentals",
-      "description": "Learn semantic markup, document structure, and accessibility basics.",
+      "title": "Dasar-Dasar HTML",
+      "description": "Pelajari markup semantik, struktur dokumen, dan dasar-dasar aksesibilitas.",
       "difficulty": "Beginner",
       "hours": 12,
       "resources": [
@@ -141,14 +141,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a semantic personal profile page",
-        "Markup a resume using only HTML"
+        "Buat halaman profil pribadi dengan markup semantik",
+        "Susun CV menggunakan HTML saja"
       ]
     },
     {
       "id": "css",
-      "title": "CSS Styling",
-      "description": "Master the box model, flexbox, grid, and responsive design.",
+      "title": "Styling dengan CSS",
+      "description": "Kuasai box model, flexbox, grid, dan responsive design.",
       "difficulty": "Beginner",
       "hours": 20,
       "resources": [
@@ -164,14 +164,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Recreate a landing page from a screenshot",
-        "Build a responsive pricing table"
+        "Tiru ulang landing page dari sebuah screenshot",
+        "Buat tabel harga yang responsif"
       ]
     },
     {
       "id": "responsive",
       "title": "Responsive Design",
-      "description": "Design layouts that adapt across breakpoints and devices.",
+      "description": "Rancang layout yang menyesuaikan diri di berbagai breakpoint dan perangkat.",
       "difficulty": "Beginner",
       "hours": 10,
       "resources": [
@@ -182,14 +182,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Make an existing project mobile-first",
-        "Build a responsive navigation bar"
+        "Ubah proyek lama menjadi mobile-first",
+        "Buat navbar yang responsif"
       ]
     },
     {
       "id": "git",
       "title": "Git & GitHub",
-      "description": "Version control fundamentals: commits, branches, and collaboration.",
+      "description": "Dasar version control: commit, branch, dan kolaborasi.",
       "difficulty": "Beginner",
       "hours": 8,
       "resources": [
@@ -200,14 +200,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Push your first repository",
-        "Practice a feature-branch workflow"
+        "Push repository pertamamu",
+        "Latihan alur kerja feature-branch"
       ]
     },
     {
       "id": "javascript",
-      "title": "JavaScript Fundamentals",
-      "description": "Variables, functions, control flow, and ES6+ syntax.",
+      "title": "Dasar-Dasar JavaScript",
+      "description": "Variabel, fungsi, control flow, dan sintaks ES6+.",
       "difficulty": "Intermediate",
       "hours": 30,
       "resources": [
@@ -223,14 +223,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a to-do list app",
-        "Build a simple calculator"
+        "Buat aplikasi to-do list",
+        "Buat kalkulator sederhana"
       ]
     },
     {
       "id": "dom",
-      "title": "DOM Manipulation",
-      "description": "Selecting, updating, and reacting to changes in the page.",
+      "title": "Manipulasi DOM",
+      "description": "Memilih, memperbarui, dan merespons perubahan pada halaman.",
       "difficulty": "Intermediate",
       "hours": 15,
       "resources": [
@@ -241,14 +241,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build an interactive quiz app",
-        "Build a dynamic image gallery"
+        "Buat aplikasi kuis interaktif",
+        "Buat galeri gambar yang dinamis"
       ]
     },
     {
       "id": "async",
-      "title": "Async JavaScript",
-      "description": "Promises, async/await, and event-driven programming.",
+      "title": "JavaScript Asynchronous",
+      "description": "Promise, async/await, dan pemrograman berbasis event.",
       "difficulty": "Intermediate",
       "hours": 12,
       "resources": [
@@ -259,14 +259,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Fetch and render weather data",
-        "Build a debounced search box"
+        "Ambil dan tampilkan data cuaca",
+        "Buat search box dengan debounce"
       ]
     },
     {
       "id": "api",
-      "title": "Working with APIs",
-      "description": "Fetch, REST conventions, and handling real-world data.",
+      "title": "Bekerja dengan API",
+      "description": "Fetch, konvensi REST, dan menangani data dunia nyata.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -277,14 +277,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Consume a public API in a dashboard",
-        "Build a paginated data table"
+        "Konsumsi API publik di sebuah dashboard",
+        "Buat tabel data dengan pagination"
       ]
     },
     {
       "id": "framework",
-      "title": "Modern Framework (React/Vue)",
-      "description": "Componentizing UI and managing state at scale.",
+      "title": "Framework Modern (React/Vue)",
+      "description": "Memecah UI jadi komponen dan mengelola state dalam skala besar.",
       "difficulty": "Advanced",
       "hours": 25,
       "resources": [
@@ -295,14 +295,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Rebuild a past project in React",
-        "Build a small SPA with routing"
+        "Bangun ulang proyek lama dengan React",
+        "Buat SPA kecil dengan routing"
       ]
     },
     {
       "id": "deploy",
       "title": "Deployment",
-      "description": "Shipping a production build to the web.",
+      "description": "Merilis production build ke internet.",
       "difficulty": "Beginner",
       "hours": 6,
       "resources": [
@@ -313,15 +313,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Deploy your portfolio to a live URL"
+        "Deploy portofoliomu ke URL live"
       ]
     }
   ],
   "backend": [
     {
       "id": "prog-basics",
-      "title": "Programming Fundamentals",
-      "description": "Core syntax, data structures, and logic in a backend language.",
+      "title": "Dasar Pemrograman",
+      "description": "Sintaks inti, struktur data, dan logika dalam bahasa backend.",
       "difficulty": "Beginner",
       "hours": 20,
       "resources": [
@@ -332,13 +332,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write basic CLI scripts"
+        "Tulis script CLI dasar"
       ]
     },
     {
       "id": "git",
       "title": "Git & Version Control",
-      "description": "Branching, merging, and collaborative workflows.",
+      "description": "Branching, merging, dan alur kerja kolaboratif.",
       "difficulty": "Beginner",
       "hours": 8,
       "resources": [
@@ -349,13 +349,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Manage a repo with feature branches"
+        "Kelola repo dengan feature branch"
       ]
     },
     {
       "id": "http",
-      "title": "HTTP & Web Fundamentals",
-      "description": "Requests, responses, status codes, and headers.",
+      "title": "HTTP & Dasar Web",
+      "description": "Request, response, status code, dan header.",
       "difficulty": "Beginner",
       "hours": 8,
       "resources": [
@@ -366,13 +366,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a raw HTTP server"
+        "Buat server HTTP mentah"
       ]
     },
     {
       "id": "databases",
-      "title": "Databases & SQL",
-      "description": "Relational modeling, queries, and indexing.",
+      "title": "Database & SQL",
+      "description": "Pemodelan relasional, query, dan indexing.",
       "difficulty": "Intermediate",
       "hours": 20,
       "resources": [
@@ -383,14 +383,14 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Design a schema for a blog",
-        "Write complex joins and aggregations"
+        "Rancang skema untuk sebuah blog",
+        "Tulis join dan agregasi yang kompleks"
       ]
     },
     {
       "id": "api-design",
-      "title": "REST API Design",
-      "description": "Designing clean, versioned, resource-oriented APIs.",
+      "title": "Desain REST API",
+      "description": "Merancang API yang rapi, ter-versi, dan berbasis resource.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -401,13 +401,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a CRUD API for a bookstore"
+        "Buat CRUD API untuk toko buku"
       ]
     },
     {
       "id": "auth",
-      "title": "Authentication & Security",
-      "description": "Sessions, tokens, hashing, and common vulnerabilities.",
+      "title": "Autentikasi & Keamanan",
+      "description": "Session, token, hashing, dan kerentanan umum.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -418,13 +418,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Add JWT auth to your API"
+        "Tambahkan autentikasi JWT ke API-mu"
       ]
     },
     {
       "id": "orm",
-      "title": "ORMs & Migrations",
-      "description": "Mapping objects to database tables safely.",
+      "title": "ORM & Migration",
+      "description": "Memetakan objek ke tabel database dengan aman.",
       "difficulty": "Intermediate",
       "hours": 12,
       "resources": [
@@ -435,13 +435,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Migrate a raw-SQL project to an ORM"
+        "Migrasikan proyek raw-SQL ke ORM"
       ]
     },
     {
       "id": "testing",
       "title": "Testing & Debugging",
-      "description": "Unit and integration tests for backend logic.",
+      "description": "Unit test dan integration test untuk logika backend.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -452,13 +452,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write a test suite for your API"
+        "Tulis test suite untuk API-mu"
       ]
     },
     {
       "id": "deploy",
       "title": "Deployment & Scaling",
-      "description": "Containerization and deploying backend services.",
+      "description": "Kontainerisasi dan deploy layanan backend.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -469,7 +469,7 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Containerize and deploy your API"
+        "Kontainerisasi dan deploy API-mu"
       ]
     }
   ],
@@ -477,7 +477,7 @@ const ROADMAPS_DATA = {
     {
       "id": "html-css",
       "title": "HTML & CSS",
-      "description": "Foundations of markup and styling.",
+      "description": "Dasar-dasar markup dan styling.",
       "difficulty": "Beginner",
       "hours": 18,
       "resources": [
@@ -488,13 +488,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a static landing page"
+        "Buat landing page statis"
       ]
     },
     {
       "id": "javascript",
-      "title": "JavaScript Fundamentals",
-      "description": "Core language features and DOM basics.",
+      "title": "Dasar-Dasar JavaScript",
+      "description": "Fitur inti bahasa dan dasar DOM.",
       "difficulty": "Beginner",
       "hours": 25,
       "resources": [
@@ -505,13 +505,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build an interactive form"
+        "Buat form interaktif"
       ]
     },
     {
       "id": "frontend-framework",
       "title": "Frontend Framework",
-      "description": "Component-based UI development.",
+      "description": "Pengembangan UI berbasis komponen.",
       "difficulty": "Intermediate",
       "hours": 25,
       "resources": [
@@ -522,13 +522,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a multi-page SPA"
+        "Buat SPA multi-halaman"
       ]
     },
     {
       "id": "backend-lang",
-      "title": "Backend Language & Server",
-      "description": "Server-side logic and routing.",
+      "title": "Bahasa & Server Backend",
+      "description": "Logika sisi server dan routing.",
       "difficulty": "Intermediate",
       "hours": 20,
       "resources": [
@@ -539,13 +539,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a REST server"
+        "Buat REST server"
       ]
     },
     {
       "id": "databases",
-      "title": "Databases",
-      "description": "Relational and non-relational data modeling.",
+      "title": "Database",
+      "description": "Pemodelan data relasional dan non-relasional.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -556,13 +556,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Design and query a normalized schema"
+        "Rancang dan query skema yang ternormalisasi"
       ]
     },
     {
       "id": "api-integration",
-      "title": "Connecting Frontend & Backend",
-      "description": "Fetching, state, and error handling across the stack.",
+      "title": "Menghubungkan Frontend & Backend",
+      "description": "Fetch, state, dan penanganan error lintas stack.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -573,13 +573,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Wire a React app to your own API"
+        "Sambungkan aplikasi React ke API buatanmu"
       ]
     },
     {
       "id": "auth",
-      "title": "Authentication",
-      "description": "End-to-end auth across client and server.",
+      "title": "Autentikasi",
+      "description": "Autentikasi end-to-end di client dan server.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -590,13 +590,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Add login/signup to your app"
+        "Tambahkan login/signup ke aplikasimu"
       ]
     },
     {
       "id": "testing",
       "title": "Testing",
-      "description": "Testing across the full stack.",
+      "description": "Testing di seluruh lapisan stack.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -607,13 +607,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write end-to-end tests for a feature"
+        "Tulis end-to-end test untuk satu fitur"
       ]
     },
     {
       "id": "deploy",
       "title": "Deployment",
-      "description": "Shipping a full-stack app to production.",
+      "description": "Merilis aplikasi full-stack ke production.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -624,7 +624,7 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Deploy your full-stack capstone project"
+        "Deploy proyek capstone full-stack-mu"
       ]
     }
   ],
@@ -632,7 +632,7 @@ const ROADMAPS_DATA = {
     {
       "id": "design-thinking",
       "title": "Design Thinking",
-      "description": "Empathize, define, ideate the foundations of UX process.",
+      "description": "Empathize, define, ideate dasar dari proses UX.",
       "difficulty": "Beginner",
       "hours": 10,
       "resources": [
@@ -643,13 +643,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Run a mini design sprint on a real problem"
+        "Jalankan mini design sprint untuk masalah nyata"
       ]
     },
     {
       "id": "research",
       "title": "User Research",
-      "description": "Interviews, surveys, and synthesizing insights.",
+      "description": "Wawancara, survei, dan sintesis insight.",
       "difficulty": "Beginner",
       "hours": 14,
       "resources": [
@@ -660,13 +660,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Conduct 5 user interviews and synthesize findings"
+        "Lakukan 5 wawancara pengguna dan rangkum temuannya"
       ]
     },
     {
       "id": "wireframing",
       "title": "Wireframing",
-      "description": "Low-fidelity structure before visual polish.",
+      "description": "Struktur low-fidelity sebelum polish visual.",
       "difficulty": "Beginner",
       "hours": 10,
       "resources": [
@@ -677,13 +677,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Wireframe a mobile app flow"
+        "Wireframe alur aplikasi mobile"
       ]
     },
     {
       "id": "visual-design",
       "title": "Visual Design",
-      "description": "Color, typography, and layout systems.",
+      "description": "Warna, tipografi, dan sistem layout.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -694,13 +694,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Design a component library"
+        "Rancang sebuah component library"
       ]
     },
     {
       "id": "prototyping",
       "title": "Prototyping",
-      "description": "Interactive prototypes for testing ideas fast.",
+      "description": "Prototipe interaktif untuk menguji ide dengan cepat.",
       "difficulty": "Intermediate",
       "hours": 12,
       "resources": [
@@ -711,13 +711,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a clickable prototype in Figma"
+        "Buat prototipe clickable di Figma"
       ]
     },
     {
       "id": "usability-testing",
       "title": "Usability Testing",
-      "description": "Validate designs with real users.",
+      "description": "Validasi desain dengan pengguna nyata.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -728,13 +728,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Run a moderated usability test"
+        "Jalankan usability test dengan moderator"
       ]
     },
     {
       "id": "handoff",
-      "title": "Design Systems & Handoff",
-      "description": "Documenting and delivering designs to engineers.",
+      "title": "Design System & Handoff",
+      "description": "Mendokumentasikan dan menyerahkan desain ke engineer.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -745,15 +745,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Publish a mini design system"
+        "Publikasikan mini design system"
       ]
     }
   ],
   "mobile": [
     {
       "id": "prog-basics",
-      "title": "Programming Fundamentals",
-      "description": "Core syntax for a mobile language (Swift/Kotlin/Dart).",
+      "title": "Dasar Pemrograman",
+      "description": "Sintaks inti bahasa mobile (Swift/Kotlin/Dart).",
       "difficulty": "Beginner",
       "hours": 18,
       "resources": [
@@ -764,13 +764,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build simple console apps"
+        "Buat aplikasi console sederhana"
       ]
     },
     {
       "id": "ui-basics",
-      "title": "Mobile UI Basics",
-      "description": "Layouts, navigation, and platform conventions.",
+      "title": "Dasar UI Mobile",
+      "description": "Layout, navigasi, dan konvensi platform.",
       "difficulty": "Beginner",
       "hours": 16,
       "resources": [
@@ -781,13 +781,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a static profile screen"
+        "Buat layar profil statis"
       ]
     },
     {
       "id": "state",
       "title": "State & Data Flow",
-      "description": "Managing UI state and local data.",
+      "description": "Mengelola state UI dan data lokal.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -798,13 +798,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a counter and form app"
+        "Buat aplikasi counter dan form"
       ]
     },
     {
       "id": "navigation",
-      "title": "Navigation & Routing",
-      "description": "Multi-screen flows and deep linking.",
+      "title": "Navigasi & Routing",
+      "description": "Alur multi-layar dan deep linking.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -815,13 +815,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a multi-tab app"
+        "Buat aplikasi multi-tab"
       ]
     },
     {
       "id": "networking",
-      "title": "Networking & APIs",
-      "description": "Fetching and caching remote data.",
+      "title": "Networking & API",
+      "description": "Mengambil dan menyimpan cache data remote.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -832,13 +832,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a weather app using a public API"
+        "Buat aplikasi cuaca dengan API publik"
       ]
     },
     {
       "id": "storage",
       "title": "Local Storage & Persistence",
-      "description": "Offline-first data with local databases.",
+      "description": "Data offline-first dengan database lokal.",
       "difficulty": "Intermediate",
       "hours": 12,
       "resources": [
@@ -849,13 +849,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Add offline caching to your app"
+        "Tambahkan caching offline ke aplikasimu"
       ]
     },
     {
       "id": "testing",
       "title": "Testing",
-      "description": "Unit and UI testing for mobile apps.",
+      "description": "Unit test dan UI test untuk aplikasi mobile.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -866,13 +866,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write tests for a core feature"
+        "Tulis test untuk fitur inti"
       ]
     },
     {
       "id": "deploy",
-      "title": "App Store Deployment",
-      "description": "Packaging and publishing to app stores.",
+      "title": "Deployment ke App Store",
+      "description": "Packaging dan publish ke app store.",
       "difficulty": "Advanced",
       "hours": 12,
       "resources": [
@@ -883,15 +883,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Publish a beta build"
+        "Publikasikan versi beta"
       ]
     }
   ],
   "cloud": [
     {
       "id": "networking",
-      "title": "Networking Fundamentals",
-      "description": "IP, DNS, load balancing, and firewalls.",
+      "title": "Dasar Networking",
+      "description": "IP, DNS, load balancing, dan firewall.",
       "difficulty": "Beginner",
       "hours": 14,
       "resources": [
@@ -902,13 +902,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Diagram a simple network topology"
+        "Gambarkan topologi jaringan sederhana"
       ]
     },
     {
       "id": "linux",
       "title": "Linux & CLI",
-      "description": "Shell fluency and system administration basics.",
+      "description": "Kefasihan shell dan dasar administrasi sistem.",
       "difficulty": "Beginner",
       "hours": 16,
       "resources": [
@@ -919,13 +919,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Automate a task with a shell script"
+        "Otomatiskan satu tugas dengan shell script"
       ]
     },
     {
       "id": "cloud-fundamentals",
-      "title": "Cloud Fundamentals",
-      "description": "Core services across a major cloud provider.",
+      "title": "Dasar Cloud",
+      "description": "Layanan inti di salah satu penyedia cloud besar.",
       "difficulty": "Intermediate",
       "hours": 20,
       "resources": [
@@ -936,13 +936,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Deploy a static site to cloud storage"
+        "Deploy situs statis ke cloud storage"
       ]
     },
     {
       "id": "iac",
       "title": "Infrastructure as Code",
-      "description": "Declaring infrastructure with code.",
+      "description": "Mendeklarasikan infrastruktur lewat kode.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -953,13 +953,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Provision a VM with Terraform"
+        "Provisioning VM dengan Terraform"
       ]
     },
     {
       "id": "containers",
-      "title": "Containers",
-      "description": "Packaging apps with Docker.",
+      "title": "Container",
+      "description": "Packaging aplikasi dengan Docker.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -970,13 +970,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Containerize an existing app"
+        "Kontainerisasi aplikasi yang sudah ada"
       ]
     },
     {
       "id": "orchestration",
       "title": "Orchestration",
-      "description": "Running containers at scale with Kubernetes.",
+      "description": "Menjalankan container dalam skala besar dengan Kubernetes.",
       "difficulty": "Advanced",
       "hours": 22,
       "resources": [
@@ -987,13 +987,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Deploy a multi-service app to a cluster"
+        "Deploy aplikasi multi-service ke cluster"
       ]
     },
     {
       "id": "monitoring",
       "title": "Monitoring & Logging",
-      "description": "Observability for distributed systems.",
+      "description": "Observability untuk sistem terdistribusi.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1004,13 +1004,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Set up dashboards and alerts"
+        "Buat dashboard dan alert"
       ]
     },
     {
       "id": "security",
-      "title": "Cloud Security",
-      "description": "IAM, secrets, and least-privilege design.",
+      "title": "Keamanan Cloud",
+      "description": "IAM, secrets, dan desain least-privilege.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1021,15 +1021,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Audit an IAM policy set"
+        "Audit satu set kebijakan IAM"
       ]
     }
   ],
   "cybersecurity": [
     {
       "id": "networking",
-      "title": "Networking Fundamentals",
-      "description": "Protocols, ports, and packet flow.",
+      "title": "Dasar Networking",
+      "description": "Protokol, port, dan alur paket data.",
       "difficulty": "Beginner",
       "hours": 16,
       "resources": [
@@ -1040,13 +1040,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Capture and analyze traffic with Wireshark"
+        "Tangkap dan analisis traffic dengan Wireshark"
       ]
     },
     {
       "id": "os-security",
-      "title": "Operating System Security",
-      "description": "Hardening Linux and Windows systems.",
+      "title": "Keamanan Sistem Operasi",
+      "description": "Mengeraskan (hardening) sistem Linux dan Windows.",
       "difficulty": "Beginner",
       "hours": 16,
       "resources": [
@@ -1057,13 +1057,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Harden a fresh VM install"
+        "Hardening satu VM baru"
       ]
     },
     {
       "id": "web-security",
-      "title": "Web Application Security",
-      "description": "Common vulnerabilities and how to find them.",
+      "title": "Keamanan Aplikasi Web",
+      "description": "Kerentanan umum dan cara menemukannya.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -1074,13 +1074,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Complete a beginner CTF web challenge"
+        "Selesaikan satu tantangan CTP web tingkat pemula"
       ]
     },
     {
       "id": "cryptography",
-      "title": "Cryptography Basics",
-      "description": "Hashing, encryption, and key management.",
+      "title": "Dasar Kriptografi",
+      "description": "Hashing, enkripsi, dan manajemen kunci.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -1091,13 +1091,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Implement basic hashing and salting"
+        "Implementasikan hashing dan salting dasar"
       ]
     },
     {
       "id": "threat-modeling",
       "title": "Threat Modeling",
-      "description": "Identifying and prioritizing risks.",
+      "description": "Mengidentifikasi dan memprioritaskan risiko.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -1108,13 +1108,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Threat model a small application"
+        "Buat threat model untuk aplikasi kecil"
       ]
     },
     {
       "id": "incident-response",
       "title": "Incident Response",
-      "description": "Detecting, containing, and recovering from incidents.",
+      "description": "Mendeteksi, menahan, dan pulih dari insiden.",
       "difficulty": "Advanced",
       "hours": 16,
       "resources": [
@@ -1125,13 +1125,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write an incident response runbook"
+        "Tulis runbook incident response"
       ]
     },
     {
       "id": "pentesting",
       "title": "Penetration Testing",
-      "description": "Ethical hacking methodology and tooling.",
+      "description": "Metodologi dan tooling ethical hacking.",
       "difficulty": "Advanced",
       "hours": 20,
       "resources": [
@@ -1142,13 +1142,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Run a scoped test against a lab environment"
+        "Jalankan test terarah di lingkungan lab"
       ]
     },
     {
       "id": "certs",
-      "title": "Certifications & Career Prep",
-      "description": "Building credibility with recognized certifications.",
+      "title": "Sertifikasi & Persiapan Karier",
+      "description": "Membangun kredibilitas lewat sertifikasi yang diakui.",
       "difficulty": "Advanced",
       "hours": 12,
       "resources": [
@@ -1159,15 +1159,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a portfolio of writeups"
+        "Bangun portofolio writeup"
       ]
     }
   ],
   "ai-engineer": [
     {
       "id": "python",
-      "title": "Python for AI",
-      "description": "Core Python and scientific libraries.",
+      "title": "Python untuk AI",
+      "description": "Python inti dan library scientific.",
       "difficulty": "Beginner",
       "hours": 20,
       "resources": [
@@ -1178,13 +1178,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Automate a data-cleaning script"
+        "Otomatiskan script pembersihan data"
       ]
     },
     {
       "id": "math",
-      "title": "Math Foundations",
-      "description": "Linear algebra, probability, and calculus intuition.",
+      "title": "Dasar Matematika",
+      "description": "Aljabar linear, probabilitas, dan intuisi kalkulus.",
       "difficulty": "Beginner",
       "hours": 20,
       "resources": [
@@ -1195,13 +1195,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Implement matrix operations from scratch"
+        "Implementasikan operasi matriks dari nol"
       ]
     },
     {
       "id": "ml-basics",
-      "title": "Machine Learning Basics",
-      "description": "Supervised learning and evaluation.",
+      "title": "Dasar Machine Learning",
+      "description": "Supervised learning dan evaluasi model.",
       "difficulty": "Intermediate",
       "hours": 22,
       "resources": [
@@ -1212,13 +1212,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Train a classifier on a public dataset"
+        "Latih classifier pada dataset publik"
       ]
     },
     {
       "id": "deep-learning",
       "title": "Deep Learning",
-      "description": "Neural networks and modern architectures.",
+      "description": "Neural network dan arsitektur modern.",
       "difficulty": "Intermediate",
       "hours": 24,
       "resources": [
@@ -1229,13 +1229,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Train a small neural net from scratch"
+        "Latih neural network kecil dari nol"
       ]
     },
     {
       "id": "llms",
-      "title": "LLMs & Prompt Engineering",
-      "description": "Working with large language models effectively.",
+      "title": "LLM & Prompt Engineering",
+      "description": "Bekerja secara efektif dengan large language model.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -1246,13 +1246,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a prompt-based summarizer"
+        "Buat summarizer berbasis prompt"
       ]
     },
     {
       "id": "apis-tools",
-      "title": "AI APIs & Tooling",
-      "description": "Integrating model APIs into applications.",
+      "title": "API & Tooling AI",
+      "description": "Mengintegrasikan API model ke dalam aplikasi.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -1263,13 +1263,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build an app powered by an LLM API"
+        "Buat aplikasi bertenaga LLM API"
       ]
     },
     {
       "id": "rag",
       "title": "Retrieval-Augmented Generation",
-      "description": "Grounding model output in external data.",
+      "description": "Menyandarkan output model pada data eksternal.",
       "difficulty": "Advanced",
       "hours": 16,
       "resources": [
@@ -1280,13 +1280,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a RAG chatbot over your own docs"
+        "Buat chatbot RAG dari dokumenmu sendiri"
       ]
     },
     {
       "id": "evaluation",
-      "title": "Evaluation & Safety",
-      "description": "Measuring quality and mitigating failure modes.",
+      "title": "Evaluasi & Safety",
+      "description": "Mengukur kualitas dan memitigasi kegagalan.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1297,13 +1297,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write an eval suite for your app"
+        "Tulis eval suite untuk aplikasimu"
       ]
     },
     {
       "id": "deploy",
       "title": "Deployment",
-      "description": "Shipping AI-powered features to production.",
+      "description": "Merilis fitur bertenaga AI ke production.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1314,15 +1314,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Deploy your AI app end-to-end"
+        "Deploy aplikasi AI-mu secara end-to-end"
       ]
     }
   ],
   "data-analyst": [
     {
       "id": "spreadsheets",
-      "title": "Spreadsheets & Data Literacy",
-      "description": "Formulas, pivot tables, and basic statistics.",
+      "title": "Spreadsheet & Literasi Data",
+      "description": "Formula, pivot table, dan statistik dasar.",
       "difficulty": "Beginner",
       "hours": 12,
       "resources": [
@@ -1333,13 +1333,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a pivot-table sales summary"
+        "Buat ringkasan penjualan dengan pivot table"
       ]
     },
     {
       "id": "sql",
-      "title": "SQL for Analysis",
-      "description": "Querying and aggregating relational data.",
+      "title": "SQL untuk Analisis",
+      "description": "Query dan agregasi data relasional.",
       "difficulty": "Beginner",
       "hours": 18,
       "resources": [
@@ -1350,13 +1350,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Write analytical queries on a sample DB"
+        "Tulis query analitis pada database contoh"
       ]
     },
     {
       "id": "python-analysis",
-      "title": "Python for Data Analysis",
-      "description": "Pandas, cleaning, and exploration.",
+      "title": "Python untuk Analisis Data",
+      "description": "Pandas, pembersihan data, dan eksplorasi.",
       "difficulty": "Intermediate",
       "hours": 20,
       "resources": [
@@ -1367,13 +1367,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Clean and explore a messy dataset"
+        "Bersihkan dan eksplorasi dataset yang berantakan"
       ]
     },
     {
       "id": "visualization",
-      "title": "Data Visualization",
-      "description": "Choosing and building the right chart.",
+      "title": "Visualisasi Data",
+      "description": "Memilih dan membuat chart yang tepat.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -1384,13 +1384,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a dashboard from a real dataset"
+        "Buat dashboard dari dataset nyata"
       ]
     },
     {
       "id": "statistics",
-      "title": "Statistics Fundamentals",
-      "description": "Distributions, hypothesis testing, and correlation.",
+      "title": "Dasar Statistik",
+      "description": "Distribusi, uji hipotesis, dan korelasi.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -1401,13 +1401,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Run a hypothesis test on sample data"
+        "Jalankan uji hipotesis pada data sampel"
       ]
     },
     {
       "id": "storytelling",
       "title": "Data Storytelling",
-      "description": "Communicating insights to stakeholders.",
+      "description": "Mengomunikasikan insight ke stakeholder.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -1418,13 +1418,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Present findings as a one-page report"
+        "Presentasikan temuan dalam laporan satu halaman"
       ]
     },
     {
       "id": "bi-tools",
-      "title": "BI Tools",
-      "description": "Building dashboards in a BI platform.",
+      "title": "Tool BI",
+      "description": "Membangun dashboard di platform BI.",
       "difficulty": "Intermediate",
       "hours": 12,
       "resources": [
@@ -1435,7 +1435,7 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build an interactive dashboard"
+        "Buat dashboard interaktif"
       ]
     }
   ],
@@ -1443,7 +1443,7 @@ const ROADMAPS_DATA = {
     {
       "id": "python",
       "title": "Python & Tooling",
-      "description": "Python fluency and the ML ecosystem.",
+      "description": "Kefasihan Python dan ekosistem ML.",
       "difficulty": "Beginner",
       "hours": 18,
       "resources": [
@@ -1454,13 +1454,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Set up a reproducible ML environment"
+        "Siapkan environment ML yang reproducible"
       ]
     },
     {
       "id": "math",
-      "title": "Math Foundations",
-      "description": "Linear algebra, calculus, and probability.",
+      "title": "Dasar Matematika",
+      "description": "Aljabar linear, kalkulus, dan probabilitas.",
       "difficulty": "Beginner",
       "hours": 22,
       "resources": [
@@ -1471,13 +1471,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Derive gradient descent by hand"
+        "Turunkan gradient descent secara manual"
       ]
     },
     {
       "id": "ml-algorithms",
-      "title": "Core ML Algorithms",
-      "description": "Regression, trees, and ensemble methods.",
+      "title": "Algoritma ML Inti",
+      "description": "Regresi, decision tree, dan ensemble method.",
       "difficulty": "Intermediate",
       "hours": 22,
       "resources": [
@@ -1488,13 +1488,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Implement linear regression from scratch"
+        "Implementasikan regresi linear dari nol"
       ]
     },
     {
       "id": "deep-learning",
       "title": "Deep Learning",
-      "description": "Neural network architectures and training.",
+      "description": "Arsitektur neural network dan proses training.",
       "difficulty": "Intermediate",
       "hours": 26,
       "resources": [
@@ -1505,13 +1505,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Train a CNN on an image dataset"
+        "Latih CNN pada dataset gambar"
       ]
     },
     {
       "id": "feature-eng",
       "title": "Feature Engineering",
-      "description": "Preparing data for model performance.",
+      "description": "Menyiapkan data untuk performa model.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -1522,13 +1522,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Improve a model with better features"
+        "Tingkatkan model dengan feature yang lebih baik"
       ]
     },
     {
       "id": "mlops",
-      "title": "MLOps Basics",
-      "description": "Experiment tracking and reproducibility.",
+      "title": "Dasar MLOps",
+      "description": "Experiment tracking dan reproducibility.",
       "difficulty": "Advanced",
       "hours": 16,
       "resources": [
@@ -1539,13 +1539,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Track experiments for a training run"
+        "Lacak eksperimen untuk satu proses training"
       ]
     },
     {
       "id": "model-serving",
       "title": "Model Serving",
-      "description": "Packaging and serving models in production.",
+      "description": "Packaging dan serving model di production.",
       "difficulty": "Advanced",
       "hours": 16,
       "resources": [
@@ -1556,13 +1556,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Serve a model behind a REST endpoint"
+        "Serve model lewat REST endpoint"
       ]
     },
     {
       "id": "scaling",
-      "title": "Scaling & Optimization",
-      "description": "Distributed training and inference efficiency.",
+      "title": "Scaling & Optimasi",
+      "description": "Distributed training dan efisiensi inferensi.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1573,13 +1573,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Profile and optimize a slow training loop"
+        "Profiling dan optimasi training loop yang lambat"
       ]
     },
     {
       "id": "capstone",
-      "title": "Capstone Project",
-      "description": "An end-to-end ML system, from data to deployment.",
+      "title": "Proyek Capstone",
+      "description": "Sistem ML end-to-end, dari data sampai deployment.",
       "difficulty": "Advanced",
       "hours": 20,
       "resources": [
@@ -1590,7 +1590,7 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Ship a full ML pipeline end-to-end"
+        "Rilis pipeline ML end-to-end"
       ]
     }
   ],
@@ -1598,7 +1598,7 @@ const ROADMAPS_DATA = {
     {
       "id": "linux",
       "title": "Linux & Scripting",
-      "description": "Shell fluency and automation basics.",
+      "description": "Kefasihan shell dan dasar otomasi.",
       "difficulty": "Beginner",
       "hours": 16,
       "resources": [
@@ -1609,13 +1609,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Automate a repetitive task with a script"
+        "Otomatiskan tugas berulang dengan script"
       ]
     },
     {
       "id": "git-cicd",
-      "title": "Git & CI/CD Foundations",
-      "description": "Automated pipelines for build and test.",
+      "title": "Dasar Git & CI/CD",
+      "description": "Pipeline otomatis untuk build dan test.",
       "difficulty": "Beginner",
       "hours": 14,
       "resources": [
@@ -1626,13 +1626,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Set up a CI pipeline for a sample repo"
+        "Buat CI pipeline untuk repo contoh"
       ]
     },
     {
       "id": "containers",
-      "title": "Containers",
-      "description": "Packaging apps with Docker.",
+      "title": "Container",
+      "description": "Packaging aplikasi dengan Docker.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -1643,13 +1643,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Containerize a multi-service app"
+        "Kontainerisasi aplikasi multi-service"
       ]
     },
     {
       "id": "orchestration",
       "title": "Orchestration",
-      "description": "Managing containers with Kubernetes.",
+      "description": "Mengelola container dengan Kubernetes.",
       "difficulty": "Advanced",
       "hours": 22,
       "resources": [
@@ -1660,13 +1660,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Deploy an app to a Kubernetes cluster"
+        "Deploy aplikasi ke cluster Kubernetes"
       ]
     },
     {
       "id": "iac",
       "title": "Infrastructure as Code",
-      "description": "Declarative infrastructure management.",
+      "description": "Manajemen infrastruktur secara deklaratif.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -1677,13 +1677,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Provision environments with Terraform"
+        "Provisioning environment dengan Terraform"
       ]
     },
     {
       "id": "monitoring",
       "title": "Monitoring & Observability",
-      "description": "Metrics, logs, and alerting.",
+      "description": "Metrik, log, dan alerting.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1694,13 +1694,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Instrument an app with metrics and alerts"
+        "Instrumentasi aplikasi dengan metrik dan alert"
       ]
     },
     {
       "id": "security",
       "title": "DevSecOps",
-      "description": "Security integrated into the delivery pipeline.",
+      "description": "Keamanan yang terintegrasi ke pipeline delivery.",
       "difficulty": "Advanced",
       "hours": 12,
       "resources": [
@@ -1711,13 +1711,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Add security scanning to a pipeline"
+        "Tambahkan security scanning ke pipeline"
       ]
     },
     {
       "id": "sre",
       "title": "Reliability Engineering",
-      "description": "SLOs, incident response, and resilience.",
+      "description": "SLO, incident response, dan resiliensi.",
       "difficulty": "Advanced",
       "hours": 14,
       "resources": [
@@ -1728,15 +1728,15 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Define SLOs for a sample service"
+        "Definisikan SLO untuk sebuah layanan contoh"
       ]
     }
   ],
   "game-dev": [
     {
       "id": "prog-basics",
-      "title": "Programming Fundamentals",
-      "description": "Core syntax and logic in a game-friendly language.",
+      "title": "Dasar Pemrograman",
+      "description": "Sintaks inti dan logika dalam bahasa yang ramah untuk game.",
       "difficulty": "Beginner",
       "hours": 18,
       "resources": [
@@ -1747,13 +1747,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build simple console mini-games"
+        "Buat mini-game console sederhana"
       ]
     },
     {
       "id": "engine-basics",
-      "title": "Game Engine Basics",
-      "description": "Scenes, objects, and the game loop.",
+      "title": "Dasar Game Engine",
+      "description": "Scene, object, dan game loop.",
       "difficulty": "Beginner",
       "hours": 16,
       "resources": [
@@ -1764,13 +1764,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a moving-object prototype"
+        "Buat prototipe objek bergerak"
       ]
     },
     {
       "id": "2d-graphics",
-      "title": "2D Graphics & Animation",
-      "description": "Sprites, tilemaps, and animation states.",
+      "title": "Grafik & Animasi 2D",
+      "description": "Sprite, tilemap, dan state animasi.",
       "difficulty": "Intermediate",
       "hours": 16,
       "resources": [
@@ -1781,13 +1781,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a 2D platformer prototype"
+        "Buat prototipe platformer 2D"
       ]
     },
     {
       "id": "physics",
-      "title": "Physics & Collisions",
-      "description": "Rigid bodies, colliders, and gravity.",
+      "title": "Fisika & Collision",
+      "description": "Rigid body, collider, dan gravitasi.",
       "difficulty": "Intermediate",
       "hours": 14,
       "resources": [
@@ -1798,13 +1798,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Add physics-based movement to a level"
+        "Tambahkan pergerakan berbasis fisika ke satu level"
       ]
     },
     {
       "id": "gameplay",
-      "title": "Gameplay Systems",
-      "description": "Input handling, state machines, and scoring.",
+      "title": "Sistem Gameplay",
+      "description": "Input handling, state machine, dan scoring.",
       "difficulty": "Intermediate",
       "hours": 18,
       "resources": [
@@ -1815,13 +1815,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Build a scoring and level-progression system"
+        "Buat sistem scoring dan progresi level"
       ]
     },
     {
       "id": "audio-ui",
       "title": "Audio & UI",
-      "description": "Sound design integration and in-game menus.",
+      "description": "Integrasi sound design dan menu in-game.",
       "difficulty": "Intermediate",
       "hours": 10,
       "resources": [
@@ -1832,13 +1832,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Add menus, sound, and a HUD"
+        "Tambahkan menu, suara, dan HUD"
       ]
     },
     {
       "id": "optimization",
-      "title": "Performance & Polish",
-      "description": "Optimizing frame rate and player feel.",
+      "title": "Performa & Polish",
+      "description": "Optimasi frame rate dan feel permainan.",
       "difficulty": "Advanced",
       "hours": 12,
       "resources": [
@@ -1849,13 +1849,13 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Profile and optimize a demo build"
+        "Profiling dan optimasi satu demo build"
       ]
     },
     {
       "id": "publish",
       "title": "Publishing",
-      "description": "Packaging and shipping a playable build.",
+      "description": "Packaging dan merilis build yang bisa dimainkan.",
       "difficulty": "Advanced",
       "hours": 10,
       "resources": [
@@ -1866,7 +1866,7 @@ const ROADMAPS_DATA = {
         }
       ],
       "projects": [
-        "Ship a playable demo build"
+        "Rilis demo build yang bisa dimainkan"
       ]
     }
   ]
@@ -1883,7 +1883,7 @@ const RESOURCES_DATA = [
       "javascript"
     ],
     "url": "https://developer.mozilla.org",
-    "description": "The most complete reference for web platform technologies."
+    "description": "Referensi paling lengkap untuk teknologi platform web."
   },
   {
     "id": "r2",
@@ -1894,7 +1894,7 @@ const RESOURCES_DATA = [
       "frontend"
     ],
     "url": "https://javascript.info",
-    "description": "A modern, in-depth JavaScript tutorial from basics to advanced topics."
+    "description": "Tutorial JavaScript modern dan mendalam, dari dasar sampai topik lanjutan."
   },
   {
     "id": "r3",
@@ -1905,7 +1905,7 @@ const RESOURCES_DATA = [
       "frontend"
     ],
     "url": "https://css-tricks.com/snippets/css/complete-guide-grid/",
-    "description": "The definitive visual reference for CSS Grid layout."
+    "description": "Referensi visual paling lengkap untuk layout CSS Grid."
   },
   {
     "id": "r4",
@@ -1916,7 +1916,7 @@ const RESOURCES_DATA = [
       "react"
     ],
     "url": "https://react.dev",
-    "description": "Official docs for building interfaces with React."
+    "description": "Dokumentasi resmi untuk membangun antarmuka dengan React."
   },
   {
     "id": "r5",
@@ -1928,7 +1928,7 @@ const RESOURCES_DATA = [
       "fullstack"
     ],
     "url": "https://www.freecodecamp.org",
-    "description": "Free, project-based curriculum covering the full web stack."
+    "description": "Kurikulum gratis berbasis proyek yang mencakup seluruh web stack."
   },
   {
     "id": "r6",
@@ -1940,7 +1940,7 @@ const RESOURCES_DATA = [
       "data-analyst"
     ],
     "url": "https://www.postgresqltutorial.com",
-    "description": "A practical, example-driven guide to SQL and PostgreSQL."
+    "description": "Panduan praktis dengan contoh untuk SQL dan PostgreSQL."
   },
   {
     "id": "r7",
@@ -1950,7 +1950,7 @@ const RESOURCES_DATA = [
       "backend"
     ],
     "url": "https://nodejs.org/en/docs",
-    "description": "Official guides for building server-side applications with Node.js."
+    "description": "Panduan resmi untuk membangun aplikasi sisi server dengan Node.js."
   },
   {
     "id": "r8",
@@ -1962,7 +1962,7 @@ const RESOURCES_DATA = [
       "devops"
     ],
     "url": "https://owasp.org/www-project-top-ten/",
-    "description": "The industry-standard list of critical web application security risks."
+    "description": "Daftar standar industri untuk risiko keamanan aplikasi web yang paling kritis."
   },
   {
     "id": "r9",
@@ -1974,7 +1974,7 @@ const RESOURCES_DATA = [
       "backend"
     ],
     "url": "https://docs.docker.com/get-started/",
-    "description": "Hands-on introduction to containerizing applications."
+    "description": "Pengenalan praktis untuk mengontainerisasi aplikasi."
   },
   {
     "id": "r10",
@@ -1985,7 +1985,7 @@ const RESOURCES_DATA = [
       "devops"
     ],
     "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
-    "description": "Interactive tutorial covering core Kubernetes concepts."
+    "description": "Tutorial interaktif yang mencakup konsep inti Kubernetes."
   },
   {
     "id": "r11",
@@ -1996,7 +1996,7 @@ const RESOURCES_DATA = [
       "devops"
     ],
     "url": "https://developer.hashicorp.com/terraform/docs",
-    "description": "Official reference for infrastructure as code with Terraform."
+    "description": "Referensi resmi untuk infrastructure as code dengan Terraform."
   },
   {
     "id": "r12",
@@ -2007,7 +2007,7 @@ const RESOURCES_DATA = [
       "machine-learning"
     ],
     "url": "https://developers.google.com/machine-learning/crash-course",
-    "description": "A fast-paced, practical introduction to machine learning."
+    "description": "Pengenalan machine learning yang cepat dan praktis."
   },
   {
     "id": "r13",
@@ -2018,7 +2018,7 @@ const RESOURCES_DATA = [
       "machine-learning"
     ],
     "url": "https://www.deeplearningbook.org",
-    "description": "The foundational textbook on deep learning theory and practice."
+    "description": "Buku fundamental tentang teori dan praktik deep learning."
   },
   {
     "id": "r14",
@@ -2028,7 +2028,7 @@ const RESOURCES_DATA = [
       "ai-engineer"
     ],
     "url": "https://www.promptingguide.ai",
-    "description": "A practical guide to prompt engineering techniques for LLMs."
+    "description": "Panduan praktis tentang teknik prompt engineering untuk LLM."
   },
   {
     "id": "r15",
@@ -2039,7 +2039,7 @@ const RESOURCES_DATA = [
       "ai-engineer"
     ],
     "url": "https://pandas.pydata.org/docs/",
-    "description": "Official reference for data manipulation and analysis in Python."
+    "description": "Referensi resmi untuk manipulasi dan analisis data di Python."
   },
   {
     "id": "r16",
@@ -2049,7 +2049,7 @@ const RESOURCES_DATA = [
       "data-analyst"
     ],
     "url": "https://www.storytellingwithdata.com",
-    "description": "Principles for communicating data clearly and persuasively."
+    "description": "Prinsip-prinsip untuk mengomunikasikan data secara jelas dan meyakinkan."
   },
   {
     "id": "r17",
@@ -2059,7 +2059,7 @@ const RESOURCES_DATA = [
       "uiux"
     ],
     "url": "https://www.nngroup.com/articles/",
-    "description": "Research-backed articles on usability and UX best practice."
+    "description": "Artikel berbasis riset tentang usability dan best practice UX."
   },
   {
     "id": "r18",
@@ -2069,7 +2069,7 @@ const RESOURCES_DATA = [
       "uiux"
     ],
     "url": "https://help.figma.com",
-    "description": "Official tutorials for prototyping and design collaboration in Figma."
+    "description": "Tutorial resmi untuk prototyping dan kolaborasi desain di Figma."
   },
   {
     "id": "r19",
@@ -2080,7 +2080,7 @@ const RESOURCES_DATA = [
       "frontend"
     ],
     "url": "https://www.refactoringui.com",
-    "description": "Practical visual design tips for developers and designers."
+    "description": "Tips desain visual praktis untuk developer dan desainer."
   },
   {
     "id": "r20",
@@ -2090,7 +2090,7 @@ const RESOURCES_DATA = [
       "mobile"
     ],
     "url": "https://kotlinlang.org/docs/home.html",
-    "description": "Official language reference for Android and cross-platform development."
+    "description": "Referensi bahasa resmi untuk pengembangan Android dan cross-platform."
   },
   {
     "id": "r21",
@@ -2101,7 +2101,7 @@ const RESOURCES_DATA = [
       "uiux"
     ],
     "url": "https://m3.material.io",
-    "description": "Google's design system for building consistent mobile interfaces."
+    "description": "Design system dari Google untuk membangun antarmuka mobile yang konsisten."
   },
   {
     "id": "r22",
@@ -2113,7 +2113,7 @@ const RESOURCES_DATA = [
       "devops"
     ],
     "url": "https://linuxjourney.com",
-    "description": "A friendly, structured path to Linux command line fluency."
+    "description": "Jalur belajar yang ramah untuk kefasihan command line Linux."
   },
   {
     "id": "r23",
@@ -2123,7 +2123,7 @@ const RESOURCES_DATA = [
       "cybersecurity"
     ],
     "url": "http://www.pentest-standard.org",
-    "description": "A standardized methodology for conducting penetration tests."
+    "description": "Metodologi terstandar untuk melakukan penetration testing."
   },
   {
     "id": "r24",
@@ -2134,7 +2134,7 @@ const RESOURCES_DATA = [
       "cloud"
     ],
     "url": "https://sre.google/sre-book/table-of-contents/",
-    "description": "Google's field guide to running large-scale, reliable systems."
+    "description": "Panduan lapangan Google untuk menjalankan sistem skala besar yang andal."
   },
   {
     "id": "r25",
@@ -2144,7 +2144,7 @@ const RESOURCES_DATA = [
       "game-dev"
     ],
     "url": "https://learn.unity.com",
-    "description": "Official learning platform for building games with Unity."
+    "description": "Platform belajar resmi untuk membangun game dengan Unity."
   },
   {
     "id": "r26",
@@ -2154,7 +2154,7 @@ const RESOURCES_DATA = [
       "game-dev"
     ],
     "url": "https://gameprogrammingpatterns.com",
-    "description": "Reusable design patterns specifically for building games."
+    "description": "Design pattern yang bisa dipakai ulang, khusus untuk membangun game."
   },
   {
     "id": "r27",
@@ -2168,7 +2168,7 @@ const RESOURCES_DATA = [
       "devops"
     ],
     "url": "https://guides.github.com/introduction/git-handbook/",
-    "description": "A concise introduction to Git fundamentals and workflows."
+    "description": "Pengenalan ringkas untuk dasar dan alur kerja Git."
   },
   {
     "id": "r28",
@@ -2178,7 +2178,7 @@ const RESOURCES_DATA = [
       "frontend"
     ],
     "url": "https://web.dev",
-    "description": "Guidance and best practices for building modern, performant websites."
+    "description": "Panduan dan best practice untuk membangun website modern yang cepat."
   },
   {
     "id": "r29",
@@ -2188,7 +2188,7 @@ const RESOURCES_DATA = [
       "ai-engineer"
     ],
     "url": "https://docs.claude.com",
-    "description": "Official reference for building applications with the Claude API."
+    "description": "Referensi resmi untuk membangun aplikasi dengan Claude API."
   },
   {
     "id": "r30",
@@ -2199,7 +2199,7 @@ const RESOURCES_DATA = [
       "machine-learning"
     ],
     "url": "https://www.khanacademy.org/math/statistics-probability",
-    "description": "Free, structured lessons covering statistics fundamentals."
+    "description": "Materi gratis dan terstruktur tentang dasar-dasar statistik."
   },
   {
     "id": "r31",
@@ -2211,7 +2211,7 @@ const RESOURCES_DATA = [
       "fullstack"
     ],
     "url": "https://www.youtube.com/@TraversyMedia",
-    "description": "Fast-paced video crash courses covering the web development stack."
+    "description": "Video crash course dengan tempo cepat yang mencakup seluruh web stack."
   },
   {
     "id": "r32",
@@ -2222,7 +2222,7 @@ const RESOURCES_DATA = [
       "machine-learning"
     ],
     "url": "https://www.3blue1brown.com/topics/neural-networks",
-    "description": "Visual, intuition-first video series explaining how neural networks work."
+    "description": "Seri video visual yang menjelaskan cara kerja neural network secara intuitif."
   },
   {
     "id": "r33",
@@ -2233,6 +2233,6 @@ const RESOURCES_DATA = [
       "cloud"
     ],
     "url": "https://www.youtube.com/@NetworkChuck",
-    "description": "Beginner-friendly videos on networking and cybersecurity fundamentals."
+    "description": "Video ramah pemula tentang dasar-dasar jaringan dan cybersecurity."
   }
 ];

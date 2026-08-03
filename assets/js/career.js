@@ -46,7 +46,7 @@ const CareerExplorer = {
         <article class="card card--hover career-card animate-slide-up">
           <div class="flex items-center justify-between">
             <div class="career-card__icon"><i data-lucide="${c.icon}" class="icon"></i></div>
-            <span class="badge ${this.difficultyBadge(c.difficulty)}">${c.difficulty}</span>
+            <span class="badge ${this.difficultyBadge(c.difficulty)}">${labelDifficulty(c.difficulty)}</span>
           </div>
           <div>
             <h3 class="career-card__title">${c.name}</h3>
@@ -54,16 +54,16 @@ const CareerExplorer = {
           </div>
           ${progress > 0 ? `
           <div>
-            <div class="flex justify-between text-xs text-secondary mb-2"><span>Your progress</span><span>${progress}%</span></div>
+            <div class="flex justify-between text-xs text-secondary mb-2"><span>Progresmu</span><span>${progress}%</span></div>
             <div class="progress"><div class="progress__fill ${progress >= 100 ? 'is-complete' : ''}" style="width:${progress}%"></div></div>
           </div>` : ''}
           <div class="career-card__stats">
-            <div><strong>${c.salary}</strong>Salary range</div>
-            <div><strong>${c.duration}</strong>Duration</div>
-            <div><strong>${c.stages}</strong>Stages</div>
+            <div><strong>${c.salary}</strong>Kisaran gaji</div>
+            <div><strong>${c.duration}</strong>Durasi</div>
+            <div><strong>${c.stages}</strong>Tahap</div>
           </div>
-          <a class="btn btn--primary btn--block" href="roadmap.html?career=${c.id}">
-            View Roadmap <i data-lucide="arrow-right" class="icon"></i>
+          <a class="btn btn--primary btn--block" href="roadmap.html?career=${c.id}" data-progressive-nav>
+            Lihat Roadmap <i data-lucide="arrow-right" class="icon"></i>
           </a>
         </article>
       `;

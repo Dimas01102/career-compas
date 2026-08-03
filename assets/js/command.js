@@ -7,24 +7,24 @@ const CommandPalette = {
 
   commands() {
     return [
-      { id: 'dashboard', label: 'Go to Dashboard', icon: 'layout-dashboard', action: () => this.navigate('dashboard.html') },
-      { id: 'careers', label: 'Go to Career Explorer', icon: 'compass', action: () => this.navigate('career.html') },
-      { id: 'resources', label: 'Go to Resources', icon: 'book-open', action: () => this.navigate('resources.html') },
-      { id: 'achievements', label: 'Go to Achievements', icon: 'trophy', action: () => this.navigate('achievements.html') },
-      { id: 'home', label: 'Go to Home', icon: 'home', action: () => this.navigate('index.html') },
-      { id: 'theme', label: 'Toggle Theme', icon: 'sun-moon', action: () => Theme.toggle() },
+      { id: 'dashboard', label: 'Buka Dashboard', icon: 'layout-dashboard', action: () => this.navigate('dashboard.html') },
+      { id: 'careers', label: 'Buka Career Explorer', icon: 'compass', action: () => this.navigate('career.html') },
+      { id: 'resources', label: 'Buka Resources', icon: 'book-open', action: () => this.navigate('resources.html') },
+      { id: 'achievements', label: 'Buka Achievements', icon: 'trophy', action: () => this.navigate('achievements.html') },
+      { id: 'home', label: 'Buka Beranda', icon: 'home', action: () => this.navigate('index.html') },
+      { id: 'theme', label: 'Ganti Tema (Terang/Gelap)', icon: 'sun-moon', action: () => Theme.toggle() },
       {
         id: 'reset',
         label: 'Reset Progress',
         icon: 'rotate-ccw',
         action: () => {
           Modal.confirm({
-            title: 'Reset all progress?',
-            body: 'This clears your saved roadmap progress, achievements, and settings on this device. This cannot be undone.',
-            confirmLabel: 'Reset everything',
+            title: 'Reset semua progress?',
+            body: 'Ini akan menghapus progress roadmap, pencapaian, dan pengaturan yang tersimpan di perangkat ini. Tindakan ini tidak bisa dibatalkan.',
+            confirmLabel: 'Reset semuanya',
             onConfirm: () => {
               CCData.resetAll();
-              showToast({ type: 'warning', title: 'Progress reset', desc: 'All local data has been cleared.' });
+              showToast({ type: 'warning', title: 'Progress direset', desc: 'Semua data lokal telah dihapus.' });
               setTimeout(() => window.location.reload(), 800);
             },
           });
@@ -47,14 +47,14 @@ const CommandPalette = {
       <div class="cmdk" role="dialog" aria-modal="true" aria-label="Command palette">
         <div class="cmdk__input-row">
           <i data-lucide="search" class="icon text-secondary"></i>
-          <input class="cmdk__input" type="text" placeholder="Type a command or search career..." aria-label="Command input" />
+          <input class="cmdk__input" type="text" placeholder="Ketik perintah atau cari career..." aria-label="Input perintah" />
           <kbd>Esc</kbd>
         </div>
         <div class="cmdk__list" role="listbox"></div>
         <div class="cmdk__footer">
-          <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> Navigate</span>
-          <span><kbd>Enter</kbd> Select</span>
-          <span><kbd>Esc</kbd> Close</span>
+          <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> Navigasi</span>
+          <span><kbd>Enter</kbd> Pilih</span>
+          <span><kbd>Esc</kbd> Tutup</span>
         </div>
       </div>
     `;
@@ -78,7 +78,7 @@ const CommandPalette = {
     const careerMatches = q
       ? CAREERS_DATA.filter((c) => c.name.toLowerCase().includes(q)).slice(0, 5).map((c) => ({
           id: `career-${c.id}`,
-          label: `Search career: ${c.name}`,
+          label: `Cari career: ${c.name}`,
           icon: c.icon,
           action: () => this.navigate(`roadmap.html?career=${c.id}`),
         }))
@@ -88,7 +88,7 @@ const CommandPalette = {
     this.activeIndex = 0;
 
     if (!this.items.length) {
-      this.list.innerHTML = `<div class="cmdk__empty">No matching commands.</div>`;
+      this.list.innerHTML = `<div class="cmdk__empty">Tidak ada perintah yang cocok.</div>`;
       return;
     }
     this.list.innerHTML = this.items
@@ -126,6 +126,7 @@ const CommandPalette = {
     this.input.value = '';
     this.render('');
     setTimeout(() => this.input.focus(), 50);
+    CCData.markCmdkHintShown();
   },
 
   close() {

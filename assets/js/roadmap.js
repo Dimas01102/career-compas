@@ -30,7 +30,7 @@ const RoadmapPage = {
 
     document.getElementById('roadmap-title').textContent = career.name;
     document.getElementById('roadmap-desc').textContent = career.description;
-    document.getElementById('roadmap-stage-count').textContent = `${completed} / ${stages.length} stages complete`;
+    document.getElementById('roadmap-stage-count').textContent = `${completed} / ${stages.length} tahap selesai`;
 
     const ringCanvas = document.getElementById('roadmap-ring');
     ChartUtil.ring(ringCanvas, pct, pct >= 100 ? ChartUtil.getCSSVar('--color-success') : ChartUtil.getCSSVar('--color-accent'));
@@ -46,31 +46,31 @@ const RoadmapPage = {
             <div class="timeline-stage__head">
               <div>
                 <div class="timeline-stage__title-row">
-                  <span class="timeline-stage__index">STAGE ${i + 1}</span>
-                  <span class="badge ${done ? 'badge--success' : 'badge--neutral'}">${done ? 'Completed' : s.difficulty}</span>
+                  <span class="timeline-stage__index">TAHAP ${i + 1}</span>
+                  <span class="badge ${done ? 'badge--success' : 'badge--neutral'}">${done ? 'Selesai' : labelDifficulty(s.difficulty)}</span>
                 </div>
                 <h3 class="timeline-stage__title">${s.title}</h3>
                 <p class="timeline-stage__desc">${s.description}</p>
                 <div class="timeline-stage__meta">
-                  <span class="badge badge--accent">${iconMarkup('clock', 'icon')} ${s.hours}h</span>
-                  <span class="badge badge--neutral">${s.difficulty}</span>
+                  <span class="badge badge--accent">${iconMarkup('clock', 'icon')} ${s.hours} jam</span>
+                  <span class="badge badge--neutral">${labelDifficulty(s.difficulty)}</span>
                 </div>
               </div>
               <i data-lucide="chevron-down" class="icon timeline-stage__chevron"></i>
             </div>
             <div class="timeline-stage__body">
               <div class="timeline-stage__body-inner">
-                <div class="timeline-stage__group-title">Recommended resources</div>
+                <div class="timeline-stage__group-title">Sumber belajar yang direkomendasikan</div>
                 <ul class="timeline-stage__list">
                   ${s.resources.map((r) => `<li>${iconMarkup(r.type === 'Video' ? 'play-circle' : r.type === 'Course' ? 'graduation-cap' : 'file-text', 'icon')} <a href="${r.url}" target="_blank" rel="noopener">${r.title}</a></li>`).join('')}
                 </ul>
-                <div class="timeline-stage__group-title">Recommended projects</div>
+                <div class="timeline-stage__group-title">Proyek yang direkomendasikan</div>
                 <ul class="timeline-stage__list">
                   ${s.projects.map((p) => `<li>${iconMarkup('folder-code', 'icon')} ${p}</li>`).join('')}
                 </ul>
                 <div class="timeline-stage__check" data-check="${s.id}" role="checkbox" aria-checked="${done}" tabindex="0">
                   <span class="checkbox ${done ? 'is-checked' : ''}">${done ? iconMarkup('check') : ''}</span>
-                  Mark stage as complete
+                  Tandai tahap ini selesai
                 </div>
               </div>
             </div>
@@ -123,7 +123,7 @@ const RoadmapPage = {
     const def = stages.find((s) => s.id === stageId);
 
     if (!wasComplete) {
-      showToast({ type: 'success', title: 'Stage completed', desc: def ? def.title : '' });
+      showToast({ type: 'success', title: 'Tahap selesai', desc: def ? def.title : '' });
       const newAch = Achievements.evaluate({ careerId: this.careerId, stageId, stageTitle: def ? def.title : '' });
       const newCompleted = stages.filter((s) => CCData.getCareerProgress(this.careerId)[s.id]?.completed).length;
       if (newCompleted === stages.length && newAch.every((a) => a.id !== 'roadmap-finisher')) {

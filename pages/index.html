@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Career Compass Build Your Career Step by Step</title>
+    <title>Career Compass Bangun Kariermu Selangkah demi Selangkah</title>
     <meta
       name="description"
-      content="Career Compass helps students, graduates, and career switchers generate a structured, interactive learning roadmap for any tech career."
+      content="Career Compass membantu pelajar, mahasiswa, fresh graduate, dan career switcher membuat roadmap belajar yang terstruktur untuk karier impian apa pun."
     />
     <link rel="stylesheet" href="../assets/css/variables.css" />
     <link rel="stylesheet" href="../assets/css/themes.css" />
@@ -30,8 +30,8 @@
         <a href="index.html" class="navbar__brand"
           ><i data-lucide="compass" class="icon"></i> Career Compass</a
         >
-        <nav class="navbar__links" aria-label="Primary">
-          <a href="index.html" class="navbar__link" data-page="home">Home</a>
+        <nav class="navbar__links" aria-label="Navigasi utama">
+          <a href="index.html" class="navbar__link" data-page="home">Beranda</a>
           <a href="career.html" class="navbar__link" data-page="careers"
             >Explorer</a
           >
@@ -52,21 +52,21 @@
           <button
             class="btn btn--secondary btn--sm"
             data-action="open-command"
-            aria-label="Open command palette"
+            aria-label="Buka command palette"
           >
-            <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
+            <i data-lucide="search" class="icon"></i> Cari <kbd>Ctrl K</kbd>
           </button>
           <button
             class="theme-toggle"
             data-action="toggle-theme"
-            aria-label="Toggle dark mode"
+            aria-label="Ganti mode gelap"
           >
             <i data-lucide="sun" class="icon icon-sun"></i>
             <i data-lucide="moon" class="icon icon-moon"></i>
           </button>
           <button
             class="navbar__toggle"
-            aria-label="Open menu"
+            aria-label="Buka menu"
             aria-expanded="false"
           >
             <i data-lucide="menu" class="icon"></i>
@@ -75,7 +75,7 @@
       </div>
     </header>
     <div class="mobile-nav">
-      <a class="mobile-nav__link" href="index.html">Home</a>
+      <a class="mobile-nav__link" href="index.html">Beranda</a>
       <a class="mobile-nav__link" href="career.html">Explorer</a>
       <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
       <a class="mobile-nav__link" href="achievements.html">Achievements</a>
@@ -88,37 +88,46 @@
         <div class="container hero__grid">
           <div class="animate-slide-up">
             <span class="hero__badge"
-              ><i data-lucide="sparkles" class="icon"></i> Free · No sign-up
-              required</span
+              ><i data-lucide="sparkles" class="icon"></i> Gratis · Tanpa perlu
+              daftar</span
             >
-            <h1 class="hero__title">Build Your Career<br />Step by Step.</h1>
+            <h1 class="hero__title">
+              Bangun Kariermu<br />Selangkah demi Selangkah.
+            </h1>
             <p class="hero__desc">
-              Career Compass turns "I want to become a developer" into a
-              structured, trackable roadmap with stages, resources, projects,
-              and progress that lives right in your browser.
+              Career Compass mengubah "saya ingin jadi developer" menjadi
+              roadmap yang terstruktur dan bisa dilacak lengkap dengan
+              tahapan, sumber belajar, proyek, dan progress yang tersimpan
+              langsung di browsermu.
             </p>
             <div class="hero__actions">
-              <a href="career.html" class="btn btn--primary btn--lg"
-                >Explore Careers <i data-lucide="arrow-right" class="icon"></i
+              <a
+                href="career.html"
+                class="btn btn--primary btn--lg"
+                data-progressive-nav
+                >Jelajahi Career <i data-lucide="arrow-right" class="icon"></i
               ></a>
-              <a href="dashboard.html" class="btn btn--secondary btn--lg"
-                >View Dashboard</a
+              <a
+                href="dashboard.html"
+                class="btn btn--secondary btn--lg"
+                data-progressive-nav
+                >Lihat Dashboard</a
               >
             </div>
             <div class="hero__proof">
               <span
                 ><strong style="color: var(--color-text-primary)">12</strong>
-                career paths</span
+                jalur karier</span
               >
               <span class="divider" style="width: 1px; height: 16px"></span>
               <span
                 ><strong style="color: var(--color-text-primary)">90+</strong>
-                curated stages</span
+                tahap belajar</span
               >
               <span class="divider" style="width: 1px; height: 16px"></span>
               <span
                 ><strong style="color: var(--color-text-primary)">100%</strong>
-                stored locally</span
+                tersimpan lokal</span
               >
             </div>
           </div>
@@ -128,15 +137,18 @@
                 <div class="text-small" style="font-weight: 600">
                   Frontend Developer
                 </div>
-                <div class="text-xs text-secondary">Roadmap preview</div>
+                <div class="text-xs text-secondary">Pratinjau roadmap</div>
               </div>
-              <span class="badge badge--accent">50% complete</span>
+              <span class="badge badge--accent" id="hero-panel-badge"
+                >0% selesai</span
+              >
             </div>
             <div id="hero-panel-stages"></div>
             <a
               href="roadmap.html?career=frontend"
               class="btn btn--secondary btn--block mt-4"
-              >Continue roadmap</a
+              data-progressive-nav
+              >Lanjutkan roadmap</a
             >
           </div>
         </div>
@@ -145,11 +157,13 @@
       <!-- Logos -->
       <section class="logos">
         <div class="container logos__row">
-          <span class="logos__label">Trusted by self-taught learners at</span>
-          <span class="logos__label">Bootcamps</span>
-          <span class="logos__label">Universities</span>
-          <span class="logos__label">Career-switch programs</span>
-          <span class="logos__label">Study groups</span>
+          <span class="logos__label"
+            >Dipercaya oleh pembelajar otodidak di</span
+          >
+          <span class="logos__label">Bootcamp</span>
+          <span class="logos__label">Kampus</span>
+          <span class="logos__label">Program career switch</span>
+          <span class="logos__label">Study group</span>
         </div>
       </section>
 
@@ -157,18 +171,18 @@
       <section class="section" id="features">
         <div class="container">
           <div class="section__head">
-            <span class="section__eyebrow">Features</span>
-            <h2>Everything a self-directed learner needs</h2>
+            <span class="section__eyebrow">Fitur</span>
+            <h2>Semua yang dibutuhkan pembelajar mandiri</h2>
           </div>
           <div class="feature-grid stagger">
             <div class="card feature-card">
               <div class="feature-card__icon">
                 <i data-lucide="route" class="icon"></i>
               </div>
-              <div class="feature-card__title">Interactive Roadmaps</div>
+              <div class="feature-card__title">Roadmap Interaktif</div>
               <p class="feature-card__desc">
-                Step-by-step timelines broken into stages with resources,
-                projects, and estimated hours.
+                Timeline langkah demi langkah yang dipecah jadi tahapan, lengkap
+                dengan sumber belajar, proyek, dan estimasi jam.
               </p>
             </div>
             <div class="card feature-card">
@@ -177,8 +191,8 @@
               </div>
               <div class="feature-card__title">Progress Tracking</div>
               <p class="feature-card__desc">
-                Checklists and dashboards that show exactly how far you've come
-                and what's next.
+                Checklist dan dashboard yang menunjukkan sejauh mana kamu sudah
+                melangkah dan apa selanjutnya.
               </p>
             </div>
             <div class="card feature-card">
@@ -187,38 +201,38 @@
               </div>
               <div class="feature-card__title">Achievements</div>
               <p class="feature-card__desc">
-                Unlock badges as you hit milestones, from your first skill to a
-                finished roadmap.
+                Buka badge setiap kali mencapai milestone, dari skill pertama
+                sampai roadmap yang tuntas.
               </p>
             </div>
             <div class="card feature-card">
               <div class="feature-card__icon">
                 <i data-lucide="search" class="icon"></i>
               </div>
-              <div class="feature-card__title">Search &amp; Filter</div>
+              <div class="feature-card__title">Search & Filter</div>
               <p class="feature-card__desc">
-                Find careers and resources fast with live search, category
-                chips, and a command palette.
+                Temukan career dan resource dengan cepat lewat live search, chip
+                kategori, dan command palette.
               </p>
             </div>
             <div class="card feature-card">
               <div class="feature-card__icon">
                 <i data-lucide="moon" class="icon"></i>
               </div>
-              <div class="feature-card__title">Dark Mode</div>
+              <div class="feature-card__title">Mode Gelap</div>
               <p class="feature-card__desc">
-                A carefully tuned dark theme that respects the same design
-                system as light mode.
+                Tema gelap yang disetel rapi, tetap mengikuti design system yang
+                sama dengan mode terang.
               </p>
             </div>
             <div class="card feature-card">
               <div class="feature-card__icon">
                 <i data-lucide="database" class="icon"></i>
               </div>
-              <div class="feature-card__title">Local-First Storage</div>
+              <div class="feature-card__title">Penyimpanan Local-First</div>
               <p class="feature-card__desc">
-                No accounts, no servers. Your progress is saved privately in
-                your own browser.
+                Tanpa akun, tanpa server. Progressmu tersimpan secara privat di
+                browsermu sendiri.
               </p>
             </div>
           </div>
@@ -232,39 +246,40 @@
       >
         <div class="container">
           <div class="section__head">
-            <span class="section__eyebrow">How it works</span>
-            <h2>From dream career to daily plan</h2>
+            <span class="section__eyebrow">Cara kerja</span>
+            <h2>Dari karier impian ke rencana harian</h2>
           </div>
           <div class="steps-row stagger">
             <div class="card step-item">
               <div class="step-item__num">01</div>
-              <div class="step-item__title">Pick a career</div>
+              <div class="step-item__title">Pilih career</div>
               <p class="step-item__desc">
-                Browse 12 tech career paths, each with salary range, duration,
-                and difficulty.
+                Jelajahi 12 jalur karier tech, masing-masing dengan kisaran
+                gaji, durasi, dan tingkat kesulitan.
               </p>
             </div>
             <div class="card step-item">
               <div class="step-item__num">02</div>
-              <div class="step-item__title">Follow the roadmap</div>
+              <div class="step-item__title">Ikuti roadmap</div>
               <p class="step-item__desc">
-                Work through ordered stages, each with resources and hands-on
-                projects.
+                Kerjakan tahapan yang sudah berurutan, masing-masing dengan
+                sumber belajar dan proyek praktik.
               </p>
             </div>
             <div class="card step-item">
               <div class="step-item__num">03</div>
-              <div class="step-item__title">Track your progress</div>
+              <div class="step-item__title">Lacak progressmu</div>
               <p class="step-item__desc">
-                Check off stages and watch your dashboard update in real time.
+                Centang tahap yang selesai dan lihat dashboard-mu terupdate
+                secara real time.
               </p>
             </div>
             <div class="card step-item">
               <div class="step-item__num">04</div>
-              <div class="step-item__title">Unlock achievements</div>
+              <div class="step-item__title">Buka achievements</div>
               <p class="step-item__desc">
-                Earn badges for milestones and build a streak of consistent
-                learning.
+                Dapatkan badge untuk setiap milestone dan bangun streak belajar
+                yang konsisten.
               </p>
             </div>
           </div>
@@ -279,11 +294,14 @@
             style="max-width: 100%"
           >
             <div>
-              <span class="section__eyebrow">Career paths</span>
-              <h2>Choose where you're headed</h2>
+              <span class="section__eyebrow">Jalur karier</span>
+              <h2>Pilih arah tujuanmu</h2>
             </div>
-            <a href="career.html" class="btn btn--secondary"
-              >View all careers</a
+            <a
+              href="career.html"
+              class="btn btn--secondary"
+              data-progressive-nav
+              >Lihat semua career</a
             >
           </div>
           <div class="category-scroll stagger" id="category-grid"></div>
@@ -297,44 +315,43 @@
       >
         <div class="container">
           <div class="section__head">
-            <span class="section__eyebrow">Testimonials</span>
-            <h2>Learners who found their footing</h2>
+            <span class="section__eyebrow">Testimoni</span>
+            <h2>Pembelajar yang menemukan pijakannya</h2>
           </div>
           <div class="testimonial-grid stagger">
             <div class="card testimonial-card">
               <p class="testimonial-card__quote">
-                "Having the roadmap broken into stages with actual project ideas
-                made it so much easier to stay consistent."
+                "Roadmap yang dipecah jadi tahapan dengan ide proyek nyata bikin
+                aku jauh lebih mudah untuk konsisten."
               </p>
               <div class="testimonial-card__person">
                 <div class="testimonial-card__avatar">RA</div>
                 <div>
                   <div class="testimonial-card__name">Rania A.</div>
                   <div class="testimonial-card__role">
-                    Career switcher, ex-marketing
+                    Career switcher, eks-marketing
                   </div>
                 </div>
               </div>
             </div>
             <div class="card testimonial-card">
               <p class="testimonial-card__quote">
-                "The dashboard is what kept me coming back seeing the streak and
-                hours logged is oddly motivating."
+                "Dashboard-nya yang bikin aku terus balik lagi lihat streak
+                dan jam yang tercatat itu memotivasi banget."
               </p>
               <div class="testimonial-card__person">
                 <div class="testimonial-card__avatar">DP</div>
                 <div>
                   <div class="testimonial-card__name">Dwi P.</div>
-                  <div class="testimonial-card__role">
-                    University student, TRPL
-                  </div>
+                  <div class="testimonial-card__role">Mahasiswa, TRPL</div>
                 </div>
               </div>
             </div>
             <div class="card testimonial-card">
               <p class="testimonial-card__quote">
-                "I used it to plan a cloud engineering path after two years as a
-                backend dev. The stage-by-stage structure just works."
+                "Aku pakai ini untuk merencanakan jalur cloud engineering
+                setelah dua tahun jadi backend dev. Struktur tahap-per-tahapnya
+                memang jalan."
               </p>
               <div class="testimonial-card__person">
                 <div class="testimonial-card__avatar">JT</div>
@@ -353,68 +370,70 @@
         <div class="container">
           <div class="section__head">
             <span class="section__eyebrow">FAQ</span>
-            <h2>Common questions</h2>
+            <h2>Pertanyaan yang sering diajukan</h2>
           </div>
           <div class="faq-list">
             <div class="faq-item">
               <button class="faq-item__q">
-                Is Career Compass free to use?
+                Apakah Career Compass gratis?
                 <i data-lucide="plus" class="icon"></i>
               </button>
               <div class="faq-item__a">
                 <p>
-                  Yes everything is free, with no account or sign-up required.
-                  Your progress is saved locally in your browser.
+                  Ya semuanya gratis, tanpa perlu akun atau pendaftaran.
+                  Progressmu tersimpan secara lokal di browser.
                 </p>
               </div>
             </div>
             <div class="faq-item">
               <button class="faq-item__q">
-                Where is my data stored? <i data-lucide="plus" class="icon"></i>
+                Di mana data saya disimpan?
+                <i data-lucide="plus" class="icon"></i>
               </button>
               <div class="faq-item__a">
                 <p>
-                  All progress, achievements, and settings are saved with
-                  LocalStorage directly in your browser. Nothing is sent to a
+                  Semua progress, achievement, dan pengaturan disimpan dengan
+                  LocalStorage langsung di browsermu. Tidak ada yang dikirim ke
                   server.
                 </p>
               </div>
             </div>
             <div class="faq-item">
               <button class="faq-item__q">
-                Will I lose progress if I clear my browser data?
+                Apakah progress hilang kalau saya hapus data browser?
                 <i data-lucide="plus" class="icon"></i>
               </button>
               <div class="faq-item__a">
                 <p>
-                  Yes. Since everything is stored locally, clearing site data or
-                  switching browsers will reset your progress. Use the export
-                  feature on the Dashboard to back it up first.
+                  Ya. Karena semuanya tersimpan secara lokal, menghapus data
+                  situs atau berpindah browser akan mereset progressmu. Gunakan
+                  fitur export di Dashboard untuk mem-backup-nya terlebih
+                  dahulu.
                 </p>
               </div>
             </div>
             <div class="faq-item">
               <button class="faq-item__q">
-                Can I follow more than one roadmap at once?
+                Bisakah saya mengikuti lebih dari satu roadmap sekaligus?
                 <i data-lucide="plus" class="icon"></i>
               </button>
               <div class="faq-item__a">
                 <p>
-                  Absolutely. Progress is tracked separately per career, so you
-                  can explore several paths in parallel.
+                  Tentu saja. Progress dilacak secara terpisah per career, jadi
+                  kamu bisa menjelajahi beberapa jalur secara paralel.
                 </p>
               </div>
             </div>
             <div class="faq-item">
               <button class="faq-item__q">
-                How do I open the command palette?
+                Bagaimana cara membuka command palette?
                 <i data-lucide="plus" class="icon"></i>
               </button>
               <div class="faq-item__a">
                 <p>
-                  Press <kbd>Ctrl</kbd> + <kbd>K</kbd> (or <kbd>Cmd</kbd> +
-                  <kbd>K</kbd> on Mac) anywhere in the app to jump between pages
-                  or run quick actions.
+                  Tekan <kbd>Ctrl</kbd> + <kbd>K</kbd> (atau <kbd>Cmd</kbd> +
+                  <kbd>K</kbd> di Mac) di mana saja dalam aplikasi untuk
+                  berpindah halaman atau menjalankan aksi cepat.
                 </p>
               </div>
             </div>
@@ -426,13 +445,16 @@
       <section class="section">
         <div class="container">
           <div class="cta-band">
-            <h2>Ready to map your next career move?</h2>
+            <h2>Siap memetakan langkah kariermu berikutnya?</h2>
             <p>
-              Pick a path, start with stage one, and let your dashboard track
-              the rest.
+              Pilih satu jalur, mulai dari tahap pertama, dan biarkan
+              dashboard-mu melacak sisanya.
             </p>
-            <a href="career.html" class="btn btn--secondary btn--lg"
-              >Get started free</a
+            <a
+              href="career.html"
+              class="btn btn--secondary btn--lg"
+              data-progressive-nav
+              >Mulai gratis sekarang</a
             >
           </div>
         </div>

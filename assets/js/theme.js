@@ -11,6 +11,6 @@ const Theme = {
     const next = current === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
     CCData.setTheme(next);
-    showToast({ type: 'info', title: `${next === 'dark' ? 'Dark' : 'Light'} mode enabled` });
+    showToast({ type: 'info', title: `Mode ${next === 'dark' ? 'gelap' : 'terang'} diaktifkan` });
   },
 };

@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dashboard Career Compass</title>
     <meta
       name="description"
-      content="Your learning statistics: progress, streak, hours learned, and skill charts."
+      content="Statistik belajarmu: progress, streak, jam belajar, dan chart skill."
     />
     <link rel="stylesheet" href="../assets/css/variables.css" />
     <link rel="stylesheet" href="../assets/css/themes.css" />
@@ -30,8 +30,8 @@
         <a href="index.html" class="navbar__brand"
           ><i data-lucide="compass" class="icon"></i> Career Compass</a
         >
-        <nav class="navbar__links" aria-label="Primary">
-          <a href="index.html" class="navbar__link" data-page="home">Home</a>
+        <nav class="navbar__links" aria-label="Navigasi utama">
+          <a href="index.html" class="navbar__link" data-page="home">Beranda</a>
           <a href="career.html" class="navbar__link" data-page="careers"
             >Explorer</a
           >
@@ -52,21 +52,21 @@
           <button
             class="btn btn--secondary btn--sm"
             data-action="open-command"
-            aria-label="Open command palette"
+            aria-label="Buka command palette"
           >
-            <i data-lucide="search" class="icon"></i> Search <kbd>Ctrl K</kbd>
+            <i data-lucide="search" class="icon"></i> Cari <kbd>Ctrl K</kbd>
           </button>
           <button
             class="theme-toggle"
             data-action="toggle-theme"
-            aria-label="Toggle dark mode"
+            aria-label="Ganti mode gelap"
           >
             <i data-lucide="sun" class="icon icon-sun"></i>
             <i data-lucide="moon" class="icon icon-moon"></i>
           </button>
           <button
             class="navbar__toggle"
-            aria-label="Open menu"
+            aria-label="Buka menu"
             aria-expanded="false"
           >
             <i data-lucide="menu" class="icon"></i>
@@ -75,7 +75,7 @@
       </div>
     </header>
     <div class="mobile-nav">
-      <a class="mobile-nav__link" href="index.html">Home</a>
+      <a class="mobile-nav__link" href="index.html">Beranda</a>
       <a class="mobile-nav__link" href="career.html">Explorer</a>
       <a class="mobile-nav__link" href="dashboard.html">Dashboard</a>
       <a class="mobile-nav__link" href="achievements.html">Achievements</a>
@@ -93,14 +93,14 @@
               ><i data-lucide="layout-dashboard" class="icon"></i>
               Dashboard</span
             >
-            <h1 class="page-header__title">Your learning statistics</h1>
+            <h1 class="page-header__title">Statistik belajarmu</h1>
             <p class="page-header__desc">
-              A snapshot of progress across every roadmap you've started.
+              Rangkuman progress dari semua roadmap yang sudah kamu mulai.
             </p>
           </div>
           <div class="flex gap-3">
             <button class="btn btn--secondary" id="export-progress">
-              <i data-lucide="download" class="icon"></i> Export progress
+              <i data-lucide="file-down" class="icon"></i> Ekspor ke PDF
             </button>
             <button class="btn btn--danger" id="reset-progress">
               <i data-lucide="rotate-ccw" class="icon"></i> Reset
@@ -117,13 +117,13 @@
             style="margin-bottom: 32px"
           >
             <i data-lucide="rocket" class="empty-state__icon"></i>
-            <div class="empty-state__title">No progress yet</div>
+            <div class="empty-state__title">Belum ada progress</div>
             <p class="empty-state__desc">
-              Pick a career and complete your first roadmap stage to see your
-              stats fill in here.
+              Pilih satu career dan selesaikan tahap roadmap pertamamu supaya
+              statistik ini mulai terisi.
             </p>
             <a href="career.html" class="btn btn--primary mt-4"
-              >Browse careers</a
+              >Jelajahi career</a
             >
           </div>
 
@@ -133,7 +133,7 @@
             <div class="card chart-panel">
               <div class="chart-panel__head">
                 <span class="chart-panel__title">Learning Distribution</span>
-                <span class="badge badge--neutral">Hours by career</span>
+                <span class="badge badge--neutral">Jam per career</span>
               </div>
               <canvas
                 id="chart-distribution"
@@ -159,7 +159,7 @@
             <div class="card chart-panel">
               <div class="chart-panel__head">
                 <span class="chart-panel__title">Weekly Progress</span>
-                <span class="badge badge--neutral">Last 7 days</span>
+                <span class="badge badge--neutral">7 hari terakhir</span>
               </div>
               <canvas
                 id="chart-weekly"
@@ -169,25 +169,25 @@
 
             <div class="card" style="padding: 20px">
               <div class="chart-panel__head">
-                <span class="chart-panel__title">Goals</span>
+                <span class="chart-panel__title">Target Belajar</span>
               </div>
               <div class="field mb-3">
-                <label for="goal-weekly">Weekly goal (hours)</label>
+                <label for="goal-weekly">Target mingguan (jam)</label>
                 <input type="number" min="0" id="goal-weekly" class="input" />
               </div>
               <div class="field mb-4">
-                <label for="goal-daily">Daily goal (minutes)</label>
+                <label for="goal-daily">Target harian (menit)</label>
                 <input type="number" min="0" id="goal-daily" class="input" />
               </div>
               <button class="btn btn--primary btn--block" id="goal-save">
-                Save goals
+                Simpan target
               </button>
             </div>
           </div>
 
           <div class="card mt-5" style="padding: 20px">
             <div class="chart-panel__head">
-              <span class="chart-panel__title">Recent Activity</span>
+              <span class="chart-panel__title">Aktivitas Terbaru</span>
             </div>
             <div id="dash-activity"></div>
           </div>

@@ -1,18 +1,17 @@
 const ACHIEVEMENTS_DEF = [
-  { id: 'first-skill', title: 'First Skill', desc: 'Complete your first roadmap stage.', icon: 'sparkles' },
-  { id: 'html-master', title: 'HTML Master', desc: 'Complete an HTML foundations stage.', icon: 'code-2' },
-  { id: 'css-wizard', title: 'CSS Wizard', desc: 'Complete a CSS or styling stage.', icon: 'palette' },
-  { id: 'javascript-hero', title: 'JavaScript Hero', desc: 'Complete a JavaScript fundamentals stage.', icon: 'zap' },
-  { id: 'project-builder', title: 'Project Builder', desc: 'Complete 5 roadmap stages total.', icon: 'hammer' },
-  { id: 'roadmap-finisher', title: 'Roadmap Finisher', desc: 'Reach 100% on any career roadmap.', icon: 'trophy' },
-  { id: 'consistent-learner', title: 'Consistent Learner', desc: 'Log activity 3 days in a row.', icon: 'flame' },
-  { id: 'explorer', title: 'Career Explorer', desc: 'View roadmaps for 3 different careers.', icon: 'compass' },
+  { id: 'first-skill', title: 'Skill Pertama', desc: 'Selesaikan tahap roadmap pertamamu.', icon: 'sparkles' },
+  { id: 'html-master', title: 'Master HTML', desc: 'Selesaikan tahap dasar-dasar HTML.', icon: 'code-2' },
+  { id: 'css-wizard', title: 'Penyihir CSS', desc: 'Selesaikan tahap CSS atau styling.', icon: 'palette' },
+  { id: 'javascript-hero', title: 'Pahlawan JavaScript', desc: 'Selesaikan tahap dasar-dasar JavaScript.', icon: 'zap' },
+  { id: 'project-builder', title: 'Pembangun Proyek', desc: 'Selesaikan 5 tahap roadmap secara total.', icon: 'hammer' },
+  { id: 'roadmap-finisher', title: 'Penuntas Roadmap', desc: 'Capai 100% pada roadmap career apa pun.', icon: 'trophy' },
+  { id: 'consistent-learner', title: 'Pembelajar Konsisten', desc: 'Catat aktivitas 3 hari berturut-turut.', icon: 'flame' },
+  { id: 'explorer', title: 'Penjelajah Karier', desc: 'Lihat roadmap untuk 3 career berbeda.', icon: 'compass' },
 ];
 
 const Achievements = {
   defs: ACHIEVEMENTS_DEF,
 
-  /** Call after any progress-changing action to check for new unlocks. */
   evaluate({ careerId, stageId, stageTitle } = {}) {
     const newlyUnlocked = [];
     const totalCompleted = CCData.getTotalCompletedStages();
@@ -49,7 +48,7 @@ const Achievements = {
       setTimeout(() => {
         showToast({
           type: 'success',
-          title: `Achievement unlocked: ${def.title}`,
+          title: `Pencapaian terbuka: ${def.title}`,
           desc: def.desc,
         });
         fireConfetti();
@@ -62,7 +61,7 @@ const Achievements = {
   logRoadmapView(careerId) {
     const already = CCData.getActivity().some((a) => a.type === 'view-roadmap' && a.ref === careerId);
     if (!already) {
-      CCData.logActivity('view-roadmap', `Viewed roadmap`, careerId);
+      CCData.logActivity('view-roadmap', `Melihat roadmap`, careerId);
     }
     this.evaluate({});
   },

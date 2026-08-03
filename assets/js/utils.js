@@ -1,3 +1,11 @@
+const LABELS = {
+  difficulty: { Beginner: 'Pemula', Intermediate: 'Menengah', Advanced: 'Lanjutan' },
+  category: { Article: 'Artikel', Video: 'Video', Documentation: 'Dokumentasi', Course: 'Kursus' },
+};
+
+function labelDifficulty(v) { return LABELS.difficulty[v] || v; }
+function labelCategory(v) { return LABELS.category[v] || v; }
+
 function debounce(fn, wait = 200) {
   let t;
   return (...args) => {
@@ -9,19 +17,19 @@ function debounce(fn, wait = 200) {
 function formatDate(iso) {
   if (!iso) return '';
   const d = new Date(iso);
-  return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+  return d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
 function timeAgo(iso) {
   if (!iso) return '';
   const diff = Date.now() - new Date(iso).getTime();
   const mins = Math.floor(diff / 60000);
-  if (mins < 1) return 'just now';
-  if (mins < 60) return `${mins}m ago`;
+  if (mins < 1) return 'baru saja';
+  if (mins < 60) return `${mins} menit lalu`;
   const hrs = Math.floor(mins / 60);
-  if (hrs < 24) return `${hrs}h ago`;
+  if (hrs < 24) return `${hrs} jam lalu`;
   const days = Math.floor(hrs / 24);
-  if (days < 7) return `${days}d ago`;
+  if (days < 7) return `${days} hari lalu`;
   return formatDate(iso);
 }
 
@@ -33,7 +41,7 @@ function refreshIcons() {
   if (window.lucide) window.lucide.createIcons();
 }
 
-/* ---------- Toasts ---------- */
+/* Toasts */
 function ensureToastStack() {
   let stack = document.querySelector('.toast-stack');
   if (!stack) {
@@ -57,7 +65,7 @@ function showToast({ type = 'info', title, desc = '', duration = 4000 }) {
       <div class="toast__title">${title}</div>
       ${desc ? `<div class="toast__desc">${desc}</div>` : ''}
     </div>
-    <button class="toast__close" aria-label="Dismiss notification"><i data-lucide="x" class="icon"></i></button>
+    <button class="toast__close" aria-label="Tutup notifikasi"><i data-lucide="x" class="icon"></i></button>
   `;
   stack.appendChild(el);
   refreshIcons();
@@ -71,7 +79,7 @@ function showToast({ type = 'info', title, desc = '', duration = 4000 }) {
   if (duration) setTimeout(remove, duration);
 }
 
-/* ---------- Confetti (lightweight canvas particles) ---------- */
+// function fireConfetti
 function fireConfetti() {
   const canvas = document.createElement('canvas');
   canvas.className = 'confetti-canvas';
